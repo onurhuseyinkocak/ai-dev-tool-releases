@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T13:35:08.375Z",
+ "generated": "2026-11-29T13:47:05.204Z",
  "page": "https://vibecodingturkey.com/releases",
  "tools": [
   {
@@ -5402,6 +5402,14 @@
    "page": "https://vibecodingturkey.com/releases/deepspeed",
    "median_gap_days": 18.562256944444446,
    "releases": [
+    {
+     "version": "0.20.2",
+     "tag": "v0.20.2",
+     "date": "2026-11-28T22:22:02Z",
+     "url": "https://github.com/deepspeedai/DeepSpeed/releases/tag/v0.20.2",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "0.20.1",
      "tag": "v0.20.1",
@@ -12216,8 +12224,24 @@
    "repo": "BerriAI/litellm",
    "kind": "framework",
    "page": "https://vibecodingturkey.com/releases/litellm",
-   "median_gap_days": 0.09249421296296297,
+   "median_gap_days": 0.08114583333333333,
    "releases": [
+    {
+     "version": "1.111.1",
+     "tag": "v1.111.1",
+     "date": "2026-11-29T00:04:20Z",
+     "url": "https://github.com/BerriAI/litellm/releases/tag/v1.111.1",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "1.108.21",
+     "tag": "v1.108.21",
+     "date": "2026-11-28T22:10:07Z",
+     "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.21",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "1.108.20",
      "tag": "v1.108.20",
@@ -12644,8 +12668,80 @@
    "repo": "ggml-org/llama.cpp",
    "kind": "runtime",
    "page": "https://vibecodingturkey.com/releases/llama-cpp",
-   "median_gap_days": 0.025983796296296297,
+   "median_gap_days": 0.0314525462962963,
    "releases": [
+    {
+     "version": "b12845",
+     "tag": "b12845",
+     "date": "2026-11-29T13:30:00Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12845",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b12844",
+     "tag": "b12844",
+     "date": "2026-11-29T10:02:53Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12844",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b12843",
+     "tag": "b12843",
+     "date": "2026-11-28T22:30:41Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12843",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b12842",
+     "tag": "b12842",
+     "date": "2026-11-28T21:59:18Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12842",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b12840",
+     "tag": "b12840",
+     "date": "2026-11-28T21:38:51Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12840",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b12839",
+     "tag": "b12839",
+     "date": "2026-11-28T20:30:14Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12839",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b12835",
+     "tag": "b12835",
+     "date": "2026-11-28T17:07:40Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12835",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b12833",
+     "tag": "b12833",
+     "date": "2026-11-28T14:04:35Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12833",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b12832",
+     "tag": "b12832",
+     "date": "2026-11-28T13:50:25Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12832",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "b12831",
      "tag": "b12831",
@@ -14998,8 +15094,16 @@
    "repo": "mudler/LocalAI",
    "kind": "runtime",
    "page": "https://vibecodingturkey.com/releases/localai",
-   "median_gap_days": 2.076296296296296,
+   "median_gap_days": 2.6438136574074074,
    "releases": [
+    {
+     "version": "5.1.0",
+     "tag": "v5.1.0",
+     "date": "2026-11-29T00:23:25Z",
+     "url": "https://github.com/mudler/LocalAI/releases/tag/v5.1.0",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "5.0.1",
      "tag": "v5.0.1",
@@ -19430,8 +19534,32 @@
    "repo": "openai/openai-cli",
    "kind": "sdk",
    "page": "https://vibecodingturkey.com/releases/openai-cli",
-   "median_gap_days": 0.917806712962963,
+   "median_gap_days": 0.9745486111111111,
    "releases": [
+    {
+     "version": "1.58.0",
+     "tag": "v1.58.0",
+     "date": "2026-11-29T03:33:35Z",
+     "url": "https://github.com/openai/openai-cli/releases/tag/v1.58.0",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "1.57.2",
+     "tag": "v1.57.2",
+     "date": "2026-11-28T23:56:04Z",
+     "url": "https://github.com/openai/openai-cli/releases/tag/v1.57.2",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "1.57.1",
+     "tag": "v1.57.1",
+     "date": "2026-11-28T22:28:29Z",
+     "url": "https://github.com/openai/openai-cli/releases/tag/v1.57.1",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "1.57.0",
      "tag": "v1.57.0",

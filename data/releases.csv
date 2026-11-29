@@ -633,6 +633,7 @@ datasets,Datasets,huggingface/datasets,data,4.1.1,4.1.1,2025-09-18T13:15:08Z,htt
 deepeval,DeepEval,confident-ai/deepeval,eval,4.2.4,python-v4.2.4,2026-09-22T16:36:00Z,https://github.com/confident-ai/deepeval/releases/tag/python-v4.2.4,0,0
 deepeval,DeepEval,confident-ai/deepeval,eval,4.2.0,python-v4.2.0,2026-08-24T21:56:54Z,https://github.com/confident-ai/deepeval/releases/tag/python-v4.2.0,0,0
 deepeval,DeepEval,confident-ai/deepeval,eval,4.1.9,python-v4.1.9,2026-08-21T05:45:09Z,https://github.com/confident-ai/deepeval/releases/tag/python-v4.1.9,0,0
+deepspeed,DeepSpeed,deepspeedai/DeepSpeed,train,0.20.2,v0.20.2,2026-11-28T22:22:02Z,https://github.com/deepspeedai/DeepSpeed/releases/tag/v0.20.2,0,0
 deepspeed,DeepSpeed,deepspeedai/DeepSpeed,train,0.20.1,v0.20.1,2026-11-24T21:39:33Z,https://github.com/deepspeedai/DeepSpeed/releases/tag/v0.20.1,0,0
 deepspeed,DeepSpeed,deepspeedai/DeepSpeed,train,0.20.0,v0.20.0,2026-11-12T23:02:58Z,https://github.com/deepspeedai/DeepSpeed/releases/tag/v0.20.0,0,0
 deepspeed,DeepSpeed,deepspeedai/DeepSpeed,train,0.19.9,v0.19.9,2026-10-29T23:42:23Z,https://github.com/deepspeedai/DeepSpeed/releases/tag/v0.19.9,0,0
@@ -1435,6 +1436,8 @@ lightrag,LightRAG,HKUDS/LightRAG,framework,1.4.9.11,v1.4.9.11,2026-01-15T18:27:1
 lightrag,LightRAG,HKUDS/LightRAG,framework,1.4.9.10,v1.4.9.10,2025-12-23T01:10:56Z,https://github.com/HKUDS/LightRAG/releases/tag/v1.4.9.10,0,0
 lightrag,LightRAG,HKUDS/LightRAG,framework,1.4.9.9,v1.4.9.9,2025-12-22T17:49:40Z,https://github.com/HKUDS/LightRAG/releases/tag/v1.4.9.9,0,1
 lightrag,LightRAG,HKUDS/LightRAG,framework,1.4.9.8,v1.4.9.8,2025-11-06T13:51:36Z,https://github.com/HKUDS/LightRAG/releases/tag/v1.4.9.8,0,0
+litellm,LiteLLM,BerriAI/litellm,framework,1.111.1,v1.111.1,2026-11-29T00:04:20Z,https://github.com/BerriAI/litellm/releases/tag/v1.111.1,0,0
+litellm,LiteLLM,BerriAI/litellm,framework,1.108.21,v1.108.21,2026-11-28T22:10:07Z,https://github.com/BerriAI/litellm/releases/tag/v1.108.21,0,0
 litellm,LiteLLM,BerriAI/litellm,framework,1.108.20,v1.108.20,2026-11-27T21:37:18Z,https://github.com/BerriAI/litellm/releases/tag/v1.108.20,0,0
 litellm,LiteLLM,BerriAI/litellm,framework,1.108.19,v1.108.19,2026-11-26T19:05:42Z,https://github.com/BerriAI/litellm/releases/tag/v1.108.19,0,0
 litellm,LiteLLM,BerriAI/litellm,framework,1.108.18,v1.108.18,2026-11-26T17:06:13Z,https://github.com/BerriAI/litellm/releases/tag/v1.108.18,0,0
@@ -1486,6 +1489,15 @@ litgpt,LitGPT,Lightning-AI/litgpt,train,0.4.12,v0.4.12,2024-09-11T19:43:17Z,http
 litgpt,LitGPT,Lightning-AI/litgpt,train,0.4.11,v0.4.11,2024-08-23T17:42:08Z,https://github.com/Lightning-AI/litgpt/releases/tag/v0.4.11,0,0
 litgpt,LitGPT,Lightning-AI/litgpt,train,0.4.10,v0.4.10,2024-08-14T01:39:16Z,https://github.com/Lightning-AI/litgpt/releases/tag/v0.4.10,0,0
 litgpt,LitGPT,Lightning-AI/litgpt,train,0.4.9,v0.4.9,2024-08-08T15:43:57Z,https://github.com/Lightning-AI/litgpt/releases/tag/v0.4.9,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b12845,b12845,2026-11-29T13:30:00Z,https://github.com/ggml-org/llama.cpp/releases/tag/b12845,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b12844,b12844,2026-11-29T10:02:53Z,https://github.com/ggml-org/llama.cpp/releases/tag/b12844,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b12843,b12843,2026-11-28T22:30:41Z,https://github.com/ggml-org/llama.cpp/releases/tag/b12843,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b12842,b12842,2026-11-28T21:59:18Z,https://github.com/ggml-org/llama.cpp/releases/tag/b12842,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b12840,b12840,2026-11-28T21:38:51Z,https://github.com/ggml-org/llama.cpp/releases/tag/b12840,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b12839,b12839,2026-11-28T20:30:14Z,https://github.com/ggml-org/llama.cpp/releases/tag/b12839,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b12835,b12835,2026-11-28T17:07:40Z,https://github.com/ggml-org/llama.cpp/releases/tag/b12835,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b12833,b12833,2026-11-28T14:04:35Z,https://github.com/ggml-org/llama.cpp/releases/tag/b12833,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b12832,b12832,2026-11-28T13:50:25Z,https://github.com/ggml-org/llama.cpp/releases/tag/b12832,0,0
 llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b12831,b12831,2026-11-28T13:33:06Z,https://github.com/ggml-org/llama.cpp/releases/tag/b12831,0,0
 llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b12830,b12830,2026-11-28T12:59:31Z,https://github.com/ggml-org/llama.cpp/releases/tag/b12830,0,0
 llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b12828,b12828,2026-11-28T12:02:31Z,https://github.com/ggml-org/llama.cpp/releases/tag/b12828,0,0
@@ -1769,6 +1781,7 @@ lobehub,LobeHub,lobehub/lobehub,app,2.2.20,v2.2.20,2026-10-18T03:18:40Z,https://
 lobehub,LobeHub,lobehub/lobehub,app,2.2.19,v2.2.19,2026-10-07T10:50:55Z,https://github.com/lobehub/lobehub/releases/tag/v2.2.19,0,0
 lobehub,LobeHub,lobehub/lobehub,app,2.2.18,v2.2.18,2026-09-20T13:11:30Z,https://github.com/lobehub/lobehub/releases/tag/v2.2.18,0,0
 lobehub,LobeHub,lobehub/lobehub,app,2.0.0,v2.0.0,2026-01-27T08:43:50Z,https://github.com/lobehub/lobehub/releases/tag/v2.0.0,1,0
+localai,LocalAI,mudler/LocalAI,runtime,5.1.0,v5.1.0,2026-11-29T00:23:25Z,https://github.com/mudler/LocalAI/releases/tag/v5.1.0,0,0
 localai,LocalAI,mudler/LocalAI,runtime,5.0.1,v5.0.1,2026-11-20T17:03:10Z,https://github.com/mudler/LocalAI/releases/tag/v5.0.1,0,0
 localai,LocalAI,mudler/LocalAI,runtime,5.0.0,v5.0.0,2026-11-18T17:00:23Z,https://github.com/mudler/LocalAI/releases/tag/v5.0.0,1,1
 localai,LocalAI,mudler/LocalAI,runtime,4.12.1,v4.12.1,2026-10-23T10:27:00Z,https://github.com/mudler/LocalAI/releases/tag/v4.12.1,0,0
@@ -2288,6 +2301,9 @@ openai-agents-python,OpenAI Agents SDK (Python),openai/openai-agents-python,sdk,
 openai-agents-python,OpenAI Agents SDK (Python),openai/openai-agents-python,sdk,0.18.2,v0.18.2,2026-07-11T01:07:46Z,https://github.com/openai/openai-agents-python/releases/tag/v0.18.2,0,0
 openai-agents-python,OpenAI Agents SDK (Python),openai/openai-agents-python,sdk,0.18.1,v0.18.1,2026-07-09T23:38:36Z,https://github.com/openai/openai-agents-python/releases/tag/v0.18.1,0,0
 openai-agents-python,OpenAI Agents SDK (Python),openai/openai-agents-python,sdk,0.18.0,v0.18.0,2026-07-07T06:01:55Z,https://github.com/openai/openai-agents-python/releases/tag/v0.18.0,0,0
+openai-cli,OpenAI CLI,openai/openai-cli,sdk,1.58.0,v1.58.0,2026-11-29T03:33:35Z,https://github.com/openai/openai-cli/releases/tag/v1.58.0,0,0
+openai-cli,OpenAI CLI,openai/openai-cli,sdk,1.57.2,v1.57.2,2026-11-28T23:56:04Z,https://github.com/openai/openai-cli/releases/tag/v1.57.2,0,0
+openai-cli,OpenAI CLI,openai/openai-cli,sdk,1.57.1,v1.57.1,2026-11-28T22:28:29Z,https://github.com/openai/openai-cli/releases/tag/v1.57.1,0,0
 openai-cli,OpenAI CLI,openai/openai-cli,sdk,1.57.0,v1.57.0,2026-11-24T23:31:37Z,https://github.com/openai/openai-cli/releases/tag/v1.57.0,0,0
 openai-cli,OpenAI CLI,openai/openai-cli,sdk,1.56.1,v1.56.1,2026-11-23T21:48:23Z,https://github.com/openai/openai-cli/releases/tag/v1.56.1,0,0
 openai-cli,OpenAI CLI,openai/openai-cli,sdk,1.56.0,v1.56.0,2026-11-21T00:14:14Z,https://github.com/openai/openai-cli/releases/tag/v1.56.0,0,0
