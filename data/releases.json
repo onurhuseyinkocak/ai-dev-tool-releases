@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T13:45:45.429Z",
+ "generated": "2026-12-06T13:57:24.391Z",
  "page": "https://vibecodingturkey.com/releases",
  "tools": [
   {
@@ -4184,6 +4184,22 @@
    "page": "https://vibecodingturkey.com/releases/context7",
    "median_gap_days": 2.0884085648148147,
    "releases": [
+    {
+     "version": "4.9.6",
+     "tag": "@upstash/context7-mcp@4.9.6",
+     "date": "2026-12-06T11:08:37Z",
+     "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.6",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "4.9.5",
+     "tag": "@upstash/context7-mcp@4.9.5",
+     "date": "2026-12-05T21:47:40Z",
+     "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.5",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "4.9.4",
      "tag": "@upstash/context7-mcp@4.9.4",
@@ -12851,6 +12867,14 @@
    "median_gap_days": 0.5136342592592592,
    "releases": [
     {
+     "version": "1.108.26",
+     "tag": "v1.108.26",
+     "date": "2026-12-05T21:03:29Z",
+     "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.26",
+     "major": false,
+     "breaking": false
+    },
+    {
      "version": "1.112.2",
      "tag": "v1.112.2",
      "date": "2026-12-04T22:43:20Z",
@@ -13348,8 +13372,88 @@
    "repo": "ggml-org/llama.cpp",
    "kind": "runtime",
    "page": "https://vibecodingturkey.com/releases/llama-cpp",
-   "median_gap_days": 0.04620949074074074,
+   "median_gap_days": 0.04861111111111111,
    "releases": [
+    {
+     "version": "b13030",
+     "tag": "b13030",
+     "date": "2026-12-06T13:51:59Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13030",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13029",
+     "tag": "b13029",
+     "date": "2026-12-06T13:34:21Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13029",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13028",
+     "tag": "b13028",
+     "date": "2026-12-06T13:12:38Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13028",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13026",
+     "tag": "b13026",
+     "date": "2026-12-06T11:15:35Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13026",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13024",
+     "tag": "b13024",
+     "date": "2026-12-06T03:52:57Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13024",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13023",
+     "tag": "b13023",
+     "date": "2026-12-05T22:51:14Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13023",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13019",
+     "tag": "b13019",
+     "date": "2026-12-05T18:27:09Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13019",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13018",
+     "tag": "b13018",
+     "date": "2026-12-05T18:08:21Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13018",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13017",
+     "tag": "b13017",
+     "date": "2026-12-05T17:43:11Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13017",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13016",
+     "tag": "b13016",
+     "date": "2026-12-05T16:19:37Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13016",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "b13007",
      "tag": "b13007",
@@ -16640,8 +16744,16 @@
    "repo": "pydantic/logfire",
    "kind": "eval",
    "page": "https://vibecodingturkey.com/releases/logfire",
-   "median_gap_days": 8.793721064814815,
+   "median_gap_days": 7.525734953703704,
    "releases": [
+    {
+     "version": "6.2.0",
+     "tag": "v6.2.0",
+     "date": "2026-12-05T18:16:56Z",
+     "url": "https://github.com/pydantic/logfire/releases/tag/v6.2.0",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "6.1.0",
      "tag": "v6.1.0",

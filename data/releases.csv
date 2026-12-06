@@ -492,6 +492,8 @@ cohere-python,Cohere Python SDK,cohere-ai/cohere-python,sdk,5.21.0,5.21.0,2026-0
 cohere-python,Cohere Python SDK,cohere-ai/cohere-python,sdk,5.20.7,5.20.7,2026-02-25T01:11:50Z,https://github.com/cohere-ai/cohere-python/releases/tag/5.20.7,0,0
 cohere-python,Cohere Python SDK,cohere-ai/cohere-python,sdk,5.20.6,5.20.6,2026-02-18T15:48:38Z,https://github.com/cohere-ai/cohere-python/releases/tag/5.20.6,0,0
 cohere-python,Cohere Python SDK,cohere-ai/cohere-python,sdk,5.20.5,5.20.5,2026-02-11T17:38:41Z,https://github.com/cohere-ai/cohere-python/releases/tag/5.20.5,0,0
+context7,Context7 MCP,upstash/context7,mcp,4.9.6,@upstash/context7-mcp@4.9.6,2026-12-06T11:08:37Z,https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.6,0,0
+context7,Context7 MCP,upstash/context7,mcp,4.9.5,@upstash/context7-mcp@4.9.5,2026-12-05T21:47:40Z,https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.5,0,0
 context7,Context7 MCP,upstash/context7,mcp,4.9.4,@upstash/context7-mcp@4.9.4,2026-12-04T11:36:19Z,https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.4,0,0
 context7,Context7 MCP,upstash/context7,mcp,4.9.3,@upstash/context7-mcp@4.9.3,2026-12-03T11:06:01Z,https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.3,0,0
 context7,Context7 MCP,upstash/context7,mcp,4.9.2,@upstash/context7-mcp@4.9.2,2026-12-01T09:17:18Z,https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.2,0,0
@@ -1514,6 +1516,7 @@ lightrag,LightRAG,HKUDS/LightRAG,framework,1.4.9.11,v1.4.9.11,2026-01-15T18:27:1
 lightrag,LightRAG,HKUDS/LightRAG,framework,1.4.9.10,v1.4.9.10,2025-12-23T01:10:56Z,https://github.com/HKUDS/LightRAG/releases/tag/v1.4.9.10,0,0
 lightrag,LightRAG,HKUDS/LightRAG,framework,1.4.9.9,v1.4.9.9,2025-12-22T17:49:40Z,https://github.com/HKUDS/LightRAG/releases/tag/v1.4.9.9,0,1
 lightrag,LightRAG,HKUDS/LightRAG,framework,1.4.9.8,v1.4.9.8,2025-11-06T13:51:36Z,https://github.com/HKUDS/LightRAG/releases/tag/v1.4.9.8,0,0
+litellm,LiteLLM,BerriAI/litellm,framework,1.108.26,v1.108.26,2026-12-05T21:03:29Z,https://github.com/BerriAI/litellm/releases/tag/v1.108.26,0,0
 litellm,LiteLLM,BerriAI/litellm,framework,1.112.2,v1.112.2,2026-12-04T22:43:20Z,https://github.com/BerriAI/litellm/releases/tag/v1.112.2,0,0
 litellm,LiteLLM,BerriAI/litellm,framework,1.108.25,v1.108.25,2026-12-04T22:08:19Z,https://github.com/BerriAI/litellm/releases/tag/v1.108.25,0,0
 litellm,LiteLLM,BerriAI/litellm,framework,1.108.24,v1.108.24,2026-12-03T20:29:57Z,https://github.com/BerriAI/litellm/releases/tag/v1.108.24,0,0
@@ -1574,6 +1577,16 @@ litgpt,LitGPT,Lightning-AI/litgpt,train,0.4.12,v0.4.12,2024-09-11T19:43:17Z,http
 litgpt,LitGPT,Lightning-AI/litgpt,train,0.4.11,v0.4.11,2024-08-23T17:42:08Z,https://github.com/Lightning-AI/litgpt/releases/tag/v0.4.11,0,0
 litgpt,LitGPT,Lightning-AI/litgpt,train,0.4.10,v0.4.10,2024-08-14T01:39:16Z,https://github.com/Lightning-AI/litgpt/releases/tag/v0.4.10,0,0
 litgpt,LitGPT,Lightning-AI/litgpt,train,0.4.9,v0.4.9,2024-08-08T15:43:57Z,https://github.com/Lightning-AI/litgpt/releases/tag/v0.4.9,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13030,b13030,2026-12-06T13:51:59Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13030,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13029,b13029,2026-12-06T13:34:21Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13029,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13028,b13028,2026-12-06T13:12:38Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13028,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13026,b13026,2026-12-06T11:15:35Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13026,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13024,b13024,2026-12-06T03:52:57Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13024,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13023,b13023,2026-12-05T22:51:14Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13023,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13019,b13019,2026-12-05T18:27:09Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13019,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13018,b13018,2026-12-05T18:08:21Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13018,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13017,b13017,2026-12-05T17:43:11Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13017,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13016,b13016,2026-12-05T16:19:37Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13016,0,0
 llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13007,b13007,2026-12-05T12:37:16Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13007,0,0
 llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13006,b13006,2026-12-05T11:59:00Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13006,0,0
 llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13005,b13005,2026-12-05T10:54:55Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13005,0,0
@@ -1973,6 +1986,7 @@ localai,LocalAI,mudler/LocalAI,runtime,4.5.5,v4.5.5,2026-06-27T12:42:04Z,https:/
 localai,LocalAI,mudler/LocalAI,runtime,4.5.4,v4.5.4,2026-06-27T00:06:11Z,https://github.com/mudler/LocalAI/releases/tag/v4.5.4,0,0
 localai,LocalAI,mudler/LocalAI,runtime,4.5.3,v4.5.3,2026-06-26T23:45:40Z,https://github.com/mudler/LocalAI/releases/tag/v4.5.3,0,0
 localai,LocalAI,mudler/LocalAI,runtime,4.5.2,v4.5.2,2026-06-26T09:20:35Z,https://github.com/mudler/LocalAI/releases/tag/v4.5.2,0,0
+logfire,Pydantic Logfire,pydantic/logfire,eval,6.2.0,v6.2.0,2026-12-05T18:16:56Z,https://github.com/pydantic/logfire/releases/tag/v6.2.0,0,0
 logfire,Pydantic Logfire,pydantic/logfire,eval,6.1.0,v6.1.0,2026-11-30T12:11:34Z,https://github.com/pydantic/logfire/releases/tag/v6.1.0,0,0
 logfire,Pydantic Logfire,pydantic/logfire,eval,6.0.1,v6.0.1,2026-11-23T15:03:00Z,https://github.com/pydantic/logfire/releases/tag/v6.0.1,0,0
 logfire,Pydantic Logfire,pydantic/logfire,eval,6.0.0,v6.0.0,2026-11-19T18:02:51Z,https://github.com/pydantic/logfire/releases/tag/v6.0.0,1,0
