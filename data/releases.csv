@@ -61,6 +61,7 @@ aider,Aider,Aider-AI/aider,agent,0.70.0,v0.70.0,2024-12-26T23:22:53Z,https://git
 aider,Aider,Aider-AI/aider,agent,0.69.0,v0.69.0,2024-12-13T19:45:41Z,https://github.com/Aider-AI/aider/releases/tag/v0.69.0,0,0
 aider,Aider,Aider-AI/aider,agent,0.68.0,v0.68.0,2024-12-10T16:28:05Z,https://github.com/Aider-AI/aider/releases/tag/v0.68.0,0,0
 aider,Aider,Aider-AI/aider,agent,0.67.0,v0.67.0,2024-12-06T14:44:33Z,https://github.com/Aider-AI/aider/releases/tag/v0.67.0,0,0
+anthropic-sdk-go,Anthropic Go SDK,anthropics/anthropic-sdk-go,sdk,2.19.0,v2.19.0,2026-12-07T18:36:42Z,https://github.com/anthropics/anthropic-sdk-go/releases/tag/v2.19.0,0,0
 anthropic-sdk-go,Anthropic Go SDK,anthropics/anthropic-sdk-go,sdk,2.18.0,v2.18.0,2026-12-03T18:30:37Z,https://github.com/anthropics/anthropic-sdk-go/releases/tag/v2.18.0,0,0
 anthropic-sdk-go,Anthropic Go SDK,anthropics/anthropic-sdk-go,sdk,2.17.0,v2.17.0,2026-12-01T16:38:50Z,https://github.com/anthropics/anthropic-sdk-go/releases/tag/v2.17.0,0,0
 anthropic-sdk-go,Anthropic Go SDK,anthropics/anthropic-sdk-go,sdk,2.16.0,v2.16.0,2026-11-30T19:30:18Z,https://github.com/anthropics/anthropic-sdk-go/releases/tag/v2.16.0,0,0
@@ -84,6 +85,7 @@ anthropic-sdk-go,Anthropic Go SDK,anthropics/anthropic-sdk-go,sdk,1.84.0,v1.84.0
 anthropic-sdk-go,Anthropic Go SDK,anthropics/anthropic-sdk-go,sdk,1.83.0,v1.83.0,2026-10-20T17:50:04Z,https://github.com/anthropics/anthropic-sdk-go/releases/tag/v1.83.0,0,0
 anthropic-sdk-go,Anthropic Go SDK,anthropics/anthropic-sdk-go,sdk,1.82.0,v1.82.0,2026-10-15T19:42:45Z,https://github.com/anthropics/anthropic-sdk-go/releases/tag/v1.82.0,0,1
 anthropic-sdk-go,Anthropic Go SDK,anthropics/anthropic-sdk-go,sdk,1.81.0,v1.81.0,2026-10-14T17:05:34Z,https://github.com/anthropics/anthropic-sdk-go/releases/tag/v1.81.0,0,0
+anthropic-sdk-java,Anthropic Java SDK,anthropics/anthropic-sdk-java,sdk,3.18.0,v3.18.0,2026-12-07T18:38:45Z,https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.18.0,0,0
 anthropic-sdk-java,Anthropic Java SDK,anthropics/anthropic-sdk-java,sdk,3.17.0,v3.17.0,2026-12-03T18:31:47Z,https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.17.0,0,0
 anthropic-sdk-java,Anthropic Java SDK,anthropics/anthropic-sdk-java,sdk,3.16.0,v3.16.0,2026-12-01T16:41:56Z,https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.16.0,0,0
 anthropic-sdk-java,Anthropic Java SDK,anthropics/anthropic-sdk-java,sdk,3.15.0,v3.15.0,2026-11-30T19:31:21Z,https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.15.0,0,0
@@ -107,6 +109,7 @@ anthropic-sdk-java,Anthropic Java SDK,anthropics/anthropic-sdk-java,sdk,2.74.0,v
 anthropic-sdk-java,Anthropic Java SDK,anthropics/anthropic-sdk-java,sdk,2.73.0,v2.73.0,2026-10-15T20:05:43Z,https://github.com/anthropics/anthropic-sdk-java/releases/tag/v2.73.0,0,1
 anthropic-sdk-java,Anthropic Java SDK,anthropics/anthropic-sdk-java,sdk,2.72.0,v2.72.0,2026-10-14T17:14:15Z,https://github.com/anthropics/anthropic-sdk-java/releases/tag/v2.72.0,0,0
 anthropic-sdk-java,Anthropic Java SDK,anthropics/anthropic-sdk-java,sdk,2.71.0,v2.71.0,2026-10-09T15:36:42Z,https://github.com/anthropics/anthropic-sdk-java/releases/tag/v2.71.0,0,0
+anthropic-sdk-python,Anthropic Python SDK,anthropics/anthropic-sdk-python,sdk,2.18.0,v2.18.0,2026-12-07T18:36:26Z,https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0,0,0
 anthropic-sdk-python,Anthropic Python SDK,anthropics/anthropic-sdk-python,sdk,2.17.0,v2.17.0,2026-12-03T18:31:03Z,https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0,0,0
 anthropic-sdk-python,Anthropic Python SDK,anthropics/anthropic-sdk-python,sdk,2.16.0,v2.16.0,2026-12-01T16:38:55Z,https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0,0,0
 anthropic-sdk-python,Anthropic Python SDK,anthropics/anthropic-sdk-python,sdk,2.15.0,v2.15.0,2026-11-30T19:30:21Z,https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0,0,0
@@ -132,6 +135,7 @@ anthropic-sdk-python,Anthropic Python SDK,anthropics/anthropic-sdk-python,sdk,1.
 anthropic-sdk-python,Anthropic Python SDK,anthropics/anthropic-sdk-python,sdk,1.13.0,v1.13.0,2026-10-09T15:28:52Z,https://github.com/anthropics/anthropic-sdk-python/releases/tag/v1.13.0,0,0
 anthropic-sdk-python,Anthropic Python SDK,anthropics/anthropic-sdk-python,sdk,1.12.1,v1.12.1,2026-10-08T03:41:38Z,https://github.com/anthropics/anthropic-sdk-python/releases/tag/v1.12.1,0,0
 anthropic-sdk-python,Anthropic Python SDK,anthropics/anthropic-sdk-python,sdk,1.12.0,v1.12.0,2026-10-07T17:57:07Z,https://github.com/anthropics/anthropic-sdk-python/releases/tag/v1.12.0,0,0
+anthropic-sdk-typescript,Anthropic TypeScript SDK,anthropics/anthropic-sdk-typescript,sdk,1.18.0,sdk-v1.18.0,2026-12-07T18:38:07Z,https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.18.0,0,0
 anthropic-sdk-typescript,Anthropic TypeScript SDK,anthropics/anthropic-sdk-typescript,sdk,1.17.0,sdk-v1.17.0,2026-12-03T18:30:56Z,https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.17.0,0,0
 anthropic-sdk-typescript,Anthropic TypeScript SDK,anthropics/anthropic-sdk-typescript,sdk,1.16.0,sdk-v1.16.0,2026-12-01T16:39:20Z,https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.16.0,0,0
 anthropic-sdk-typescript,Anthropic TypeScript SDK,anthropics/anthropic-sdk-typescript,sdk,1.15.0,sdk-v1.15.0,2026-11-30T19:30:35Z,https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.15.0,0,0
@@ -333,6 +337,7 @@ claude-agent-sdk-python,Claude Agent SDK (Python),anthropics/claude-agent-sdk-py
 claude-agent-sdk-python,Claude Agent SDK (Python),anthropics/claude-agent-sdk-python,sdk,0.2.170,v0.2.170,2026-10-21T04:15:33Z,https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.170,0,0
 claude-agent-sdk-python,Claude Agent SDK (Python),anthropics/claude-agent-sdk-python,sdk,0.2.169,v0.2.169,2026-10-20T21:39:30Z,https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.169,0,0
 claude-agent-sdk-python,Claude Agent SDK (Python),anthropics/claude-agent-sdk-python,sdk,0.2.168,v0.2.168,2026-10-15T20:22:18Z,https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.168,0,0
+claude-agent-sdk-typescript,Claude Agent SDK (TypeScript),anthropics/claude-agent-sdk-typescript,sdk,0.3.339,v0.3.339,2026-12-07T21:23:11Z,https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.339,0,0
 claude-agent-sdk-typescript,Claude Agent SDK (TypeScript),anthropics/claude-agent-sdk-typescript,sdk,0.3.337,v0.3.337,2026-12-04T19:25:15Z,https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.337,0,0
 claude-agent-sdk-typescript,Claude Agent SDK (TypeScript),anthropics/claude-agent-sdk-typescript,sdk,0.3.336,v0.3.336,2026-12-03T20:16:03Z,https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.336,0,0
 claude-agent-sdk-typescript,Claude Agent SDK (TypeScript),anthropics/claude-agent-sdk-typescript,sdk,0.3.335,v0.3.335,2026-12-03T00:17:19Z,https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.335,0,0
@@ -360,6 +365,7 @@ claude-agent-sdk-typescript,Claude Agent SDK (TypeScript),anthropics/claude-agen
 claude-agent-sdk-typescript,Claude Agent SDK (TypeScript),anthropics/claude-agent-sdk-typescript,sdk,0.3.309,v0.3.309,2026-10-22T22:18:33Z,https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.309,0,0
 claude-agent-sdk-typescript,Claude Agent SDK (TypeScript),anthropics/claude-agent-sdk-typescript,sdk,0.3.308,v0.3.308,2026-10-22T04:35:21Z,https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.308,0,0
 claude-agent-sdk-typescript,Claude Agent SDK (TypeScript),anthropics/claude-agent-sdk-typescript,sdk,0.3.307,v0.3.307,2026-10-21T22:17:12Z,https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.307,0,0
+claude-code,Claude Code,anthropics/claude-code,agent,2.1.339,v2.1.339,2026-12-07T21:23:46Z,https://github.com/anthropics/claude-code/releases/tag/v2.1.339,0,0
 claude-code,Claude Code,anthropics/claude-code,agent,2.1.337,v2.1.337,2026-12-04T19:25:32Z,https://github.com/anthropics/claude-code/releases/tag/v2.1.337,0,0
 claude-code,Claude Code,anthropics/claude-code,agent,2.1.336,v2.1.336,2026-12-03T20:16:11Z,https://github.com/anthropics/claude-code/releases/tag/v2.1.336,0,0
 claude-code,Claude Code,anthropics/claude-code,agent,2.1.335,v2.1.335,2026-12-03T00:17:36Z,https://github.com/anthropics/claude-code/releases/tag/v2.1.335,0,0
@@ -493,6 +499,7 @@ cohere-python,Cohere Python SDK,cohere-ai/cohere-python,sdk,5.21.0,5.21.0,2026-0
 cohere-python,Cohere Python SDK,cohere-ai/cohere-python,sdk,5.20.7,5.20.7,2026-02-25T01:11:50Z,https://github.com/cohere-ai/cohere-python/releases/tag/5.20.7,0,0
 cohere-python,Cohere Python SDK,cohere-ai/cohere-python,sdk,5.20.6,5.20.6,2026-02-18T15:48:38Z,https://github.com/cohere-ai/cohere-python/releases/tag/5.20.6,0,0
 cohere-python,Cohere Python SDK,cohere-ai/cohere-python,sdk,5.20.5,5.20.5,2026-02-11T17:38:41Z,https://github.com/cohere-ai/cohere-python/releases/tag/5.20.5,0,0
+context7,Context7 MCP,upstash/context7,mcp,4.9.8,@upstash/context7-mcp@4.9.8,2026-12-08T12:45:01Z,https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.8,0,0
 context7,Context7 MCP,upstash/context7,mcp,4.9.7,@upstash/context7-mcp@4.9.7,2026-12-07T09:59:23Z,https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.7,0,0
 context7,Context7 MCP,upstash/context7,mcp,4.9.6,@upstash/context7-mcp@4.9.6,2026-12-06T11:08:37Z,https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.6,0,0
 context7,Context7 MCP,upstash/context7,mcp,4.9.5,@upstash/context7-mcp@4.9.5,2026-12-05T21:47:40Z,https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.5,0,0
@@ -951,6 +958,7 @@ google-adk-python,Google ADK (Python),google/adk-python,framework,2.6.3,v2.6.3,2
 google-adk-python,Google ADK (Python),google/adk-python,framework,2.6.2,v2.6.2,2026-08-04T01:18:32Z,https://github.com/google/adk-python/releases/tag/v2.6.2,0,0
 google-adk-python,Google ADK (Python),google/adk-python,framework,2.6.1,v2.6.1,2026-07-31T21:14:57Z,https://github.com/google/adk-python/releases/tag/v2.6.1,0,0
 google-adk-python,Google ADK (Python),google/adk-python,framework,1.37.0,v1.37.0,2026-07-30T18:10:52Z,https://github.com/google/adk-python/releases/tag/v1.37.0,0,0
+google-genai-go,Google Gen AI SDK (Go),googleapis/go-genai,sdk,1.81.0,v1.81.0,2026-12-08T02:54:03Z,https://github.com/googleapis/go-genai/releases/tag/v1.81.0,0,0
 google-genai-go,Google Gen AI SDK (Go),googleapis/go-genai,sdk,1.80.0,v1.80.0,2026-12-02T23:39:34Z,https://github.com/googleapis/go-genai/releases/tag/v1.80.0,0,0
 google-genai-go,Google Gen AI SDK (Go),googleapis/go-genai,sdk,1.79.1,v1.79.1,2026-11-18T21:49:48Z,https://github.com/googleapis/go-genai/releases/tag/v1.79.1,0,0
 google-genai-go,Google Gen AI SDK (Go),googleapis/go-genai,sdk,1.79.0,v1.79.0,2026-11-18T07:10:34Z,https://github.com/googleapis/go-genai/releases/tag/v1.79.0,0,0
@@ -972,6 +980,7 @@ google-genai-go,Google Gen AI SDK (Go),googleapis/go-genai,sdk,1.64.0,v1.64.0,20
 google-genai-go,Google Gen AI SDK (Go),googleapis/go-genai,sdk,1.63.0,v1.63.0,2026-07-09T00:44:43Z,https://github.com/googleapis/go-genai/releases/tag/v1.63.0,0,0
 google-genai-go,Google Gen AI SDK (Go),googleapis/go-genai,sdk,1.62.0,v1.62.0,2026-06-24T01:01:44Z,https://github.com/googleapis/go-genai/releases/tag/v1.62.0,0,0
 google-genai-go,Google Gen AI SDK (Go),googleapis/go-genai,sdk,1.61.0,v1.61.0,2026-06-17T22:18:26Z,https://github.com/googleapis/go-genai/releases/tag/v1.61.0,0,0
+google-genai-java,Google Gen AI SDK (Java),googleapis/java-genai,sdk,2.8.0,v2.8.0,2026-12-08T02:58:55Z,https://github.com/googleapis/java-genai/releases/tag/v2.8.0,0,0
 google-genai-java,Google Gen AI SDK (Java),googleapis/java-genai,sdk,2.7.0,v2.7.0,2026-12-02T23:59:36Z,https://github.com/googleapis/java-genai/releases/tag/v2.7.0,0,0
 google-genai-java,Google Gen AI SDK (Java),googleapis/java-genai,sdk,2.6.0,v2.6.0,2026-11-18T21:52:37Z,https://github.com/googleapis/java-genai/releases/tag/v2.6.0,0,0
 google-genai-java,Google Gen AI SDK (Java),googleapis/java-genai,sdk,2.5.0,v2.5.0,2026-11-18T07:10:33Z,https://github.com/googleapis/java-genai/releases/tag/v2.5.0,0,0
@@ -993,6 +1002,7 @@ google-genai-java,Google Gen AI SDK (Java),googleapis/java-genai,sdk,1.71.0,v1.7
 google-genai-java,Google Gen AI SDK (Java),googleapis/java-genai,sdk,1.70.0,v1.70.0,2026-09-02T17:03:16Z,https://github.com/googleapis/java-genai/releases/tag/v1.70.0,0,0
 google-genai-java,Google Gen AI SDK (Java),googleapis/java-genai,sdk,1.69.0,v1.69.0,2026-09-01T17:34:32Z,https://github.com/googleapis/java-genai/releases/tag/v1.69.0,0,0
 google-genai-java,Google Gen AI SDK (Java),googleapis/java-genai,sdk,1.68.0,v1.68.0,2026-08-25T21:35:00Z,https://github.com/googleapis/java-genai/releases/tag/v1.68.0,0,0
+google-genai-js,Google Gen AI SDK (JS),googleapis/js-genai,sdk,3.8.0,v3.8.0,2026-12-08T02:52:22Z,https://github.com/googleapis/js-genai/releases/tag/v3.8.0,0,0
 google-genai-js,Google Gen AI SDK (JS),googleapis/js-genai,sdk,3.7.0,v3.7.0,2026-12-03T00:07:20Z,https://github.com/googleapis/js-genai/releases/tag/v3.7.0,0,0
 google-genai-js,Google Gen AI SDK (JS),googleapis/js-genai,sdk,3.6.1,v3.6.1,2026-11-18T21:52:37Z,https://github.com/googleapis/js-genai/releases/tag/v3.6.1,0,0
 google-genai-js,Google Gen AI SDK (JS),googleapis/js-genai,sdk,3.6.0,v3.6.0,2026-11-18T07:18:47Z,https://github.com/googleapis/js-genai/releases/tag/v3.6.0,0,0
@@ -1014,6 +1024,7 @@ google-genai-js,Google Gen AI SDK (JS),googleapis/js-genai,sdk,2.25.0,v2.25.0,20
 google-genai-js,Google Gen AI SDK (JS),googleapis/js-genai,sdk,2.24.0,v2.24.0,2026-09-22T04:46:10Z,https://github.com/googleapis/js-genai/releases/tag/v2.24.0,0,0
 google-genai-js,Google Gen AI SDK (JS),googleapis/js-genai,sdk,2.23.0,v2.23.0,2026-09-16T23:16:29Z,https://github.com/googleapis/js-genai/releases/tag/v2.23.0,0,0
 google-genai-js,Google Gen AI SDK (JS),googleapis/js-genai,sdk,2.22.0,v2.22.0,2026-09-10T22:28:57Z,https://github.com/googleapis/js-genai/releases/tag/v2.22.0,0,0
+google-genai-python,Google Gen AI SDK (Python),googleapis/python-genai,sdk,3.8.0,v3.8.0,2026-12-08T02:53:29Z,https://github.com/googleapis/python-genai/releases/tag/v3.8.0,0,0
 google-genai-python,Google Gen AI SDK (Python),googleapis/python-genai,sdk,3.7.0,v3.7.0,2026-12-02T23:40:36Z,https://github.com/googleapis/python-genai/releases/tag/v3.7.0,0,0
 google-genai-python,Google Gen AI SDK (Python),googleapis/python-genai,sdk,3.6.1,v3.6.1,2026-11-18T21:48:51Z,https://github.com/googleapis/python-genai/releases/tag/v3.6.1,0,0
 google-genai-python,Google Gen AI SDK (Python),googleapis/python-genai,sdk,3.6.0,v3.6.0,2026-11-18T07:09:36Z,https://github.com/googleapis/python-genai/releases/tag/v3.6.0,0,0
@@ -1520,6 +1531,8 @@ lightrag,LightRAG,HKUDS/LightRAG,framework,1.4.9.11,v1.4.9.11,2026-01-15T18:27:1
 lightrag,LightRAG,HKUDS/LightRAG,framework,1.4.9.10,v1.4.9.10,2025-12-23T01:10:56Z,https://github.com/HKUDS/LightRAG/releases/tag/v1.4.9.10,0,0
 lightrag,LightRAG,HKUDS/LightRAG,framework,1.4.9.9,v1.4.9.9,2025-12-22T17:49:40Z,https://github.com/HKUDS/LightRAG/releases/tag/v1.4.9.9,0,1
 lightrag,LightRAG,HKUDS/LightRAG,framework,1.4.9.8,v1.4.9.8,2025-11-06T13:51:36Z,https://github.com/HKUDS/LightRAG/releases/tag/v1.4.9.8,0,0
+litellm,LiteLLM,BerriAI/litellm,framework,1.108.27,v1.108.27,2026-12-07T21:04:18Z,https://github.com/BerriAI/litellm/releases/tag/v1.108.27,0,0
+litellm,LiteLLM,BerriAI/litellm,framework,1.112.3,v1.112.3,2026-12-07T21:03:44Z,https://github.com/BerriAI/litellm/releases/tag/v1.112.3,0,0
 litellm,LiteLLM,BerriAI/litellm,framework,1.108.26,v1.108.26,2026-12-05T21:03:29Z,https://github.com/BerriAI/litellm/releases/tag/v1.108.26,0,0
 litellm,LiteLLM,BerriAI/litellm,framework,1.112.2,v1.112.2,2026-12-04T22:43:20Z,https://github.com/BerriAI/litellm/releases/tag/v1.112.2,0,0
 litellm,LiteLLM,BerriAI/litellm,framework,1.108.25,v1.108.25,2026-12-04T22:08:19Z,https://github.com/BerriAI/litellm/releases/tag/v1.108.25,0,0
@@ -1581,6 +1594,24 @@ litgpt,LitGPT,Lightning-AI/litgpt,train,0.4.12,v0.4.12,2024-09-11T19:43:17Z,http
 litgpt,LitGPT,Lightning-AI/litgpt,train,0.4.11,v0.4.11,2024-08-23T17:42:08Z,https://github.com/Lightning-AI/litgpt/releases/tag/v0.4.11,0,0
 litgpt,LitGPT,Lightning-AI/litgpt,train,0.4.10,v0.4.10,2024-08-14T01:39:16Z,https://github.com/Lightning-AI/litgpt/releases/tag/v0.4.10,0,0
 litgpt,LitGPT,Lightning-AI/litgpt,train,0.4.9,v0.4.9,2024-08-08T15:43:57Z,https://github.com/Lightning-AI/litgpt/releases/tag/v0.4.9,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13077,b13077,2026-12-08T15:26:17Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13077,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13075,b13075,2026-12-08T12:50:36Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13075,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13074,b13074,2026-12-08T12:29:40Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13074,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13072,b13072,2026-12-08T11:58:43Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13072,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13071,b13071,2026-12-08T10:52:45Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13071,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13070,b13070,2026-12-08T08:29:20Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13070,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13069,b13069,2026-12-08T07:28:04Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13069,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13068,b13068,2026-12-08T07:02:06Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13068,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13067,b13067,2026-12-08T06:44:05Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13067,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13065,b13065,2026-12-08T05:40:16Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13065,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13059,b13059,2026-12-08T04:58:41Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13059,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13056,b13056,2026-12-07T21:54:10Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13056,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13054,b13054,2026-12-07T21:15:55Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13054,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13053,b13053,2026-12-07T20:52:38Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13053,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13051,b13051,2026-12-07T20:10:04Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13051,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13050,b13050,2026-12-07T19:54:18Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13050,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13048,b13048,2026-12-07T19:48:34Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13048,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13047,b13047,2026-12-07T18:56:06Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13047,0,0
 llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13046,b13046,2026-12-07T16:06:43Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13046,0,0
 llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13045,b13045,2026-12-07T12:01:28Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13045,0,0
 llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13044,b13044,2026-12-07T10:40:44Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13044,0,0
@@ -2097,6 +2128,7 @@ mcp-go,mcp-go,mark3labs/mcp-go,mcp,0.53.0,v0.53.0,2026-05-12T10:17:00Z,https://g
 mcp-go,mcp-go,mark3labs/mcp-go,mcp,0.52.0,v0.52.0,2026-05-05T10:20:25Z,https://github.com/mark3labs/mcp-go/releases/tag/v0.52.0,0,0
 mcp-go,mcp-go,mark3labs/mcp-go,mcp,0.51.0,v0.51.0,2026-05-04T13:02:22Z,https://github.com/mark3labs/mcp-go/releases/tag/v0.51.0,0,0
 mcp-go,mcp-go,mark3labs/mcp-go,mcp,0.50.0,v0.50.0,2026-04-30T13:01:54Z,https://github.com/mark3labs/mcp-go/releases/tag/v0.50.0,0,0
+mcp-go-sdk,MCP Go SDK,modelcontextprotocol/go-sdk,mcp,1.9.1,v1.9.1,2026-12-07T17:04:34Z,https://github.com/modelcontextprotocol/go-sdk/releases/tag/v1.9.1,0,0
 mcp-go-sdk,MCP Go SDK,modelcontextprotocol/go-sdk,mcp,1.9.0,v1.9.0,2026-11-30T13:31:37Z,https://github.com/modelcontextprotocol/go-sdk/releases/tag/v1.9.0,0,0
 mcp-go-sdk,MCP Go SDK,modelcontextprotocol/go-sdk,mcp,1.8.0,v1.8.0,2026-09-14T08:05:46Z,https://github.com/modelcontextprotocol/go-sdk/releases/tag/v1.8.0,0,0
 mcp-go-sdk,MCP Go SDK,modelcontextprotocol/go-sdk,mcp,1.7.0,v1.7.0,2026-07-28T13:09:53Z,https://github.com/modelcontextprotocol/go-sdk/releases/tag/v1.7.0,0,0
@@ -2213,6 +2245,7 @@ mcp-servers,MCP reference servers,modelcontextprotocol/servers,mcp,2.2.0,v2.2.0,
 mcp-servers,MCP reference servers,modelcontextprotocol/servers,mcp,2.1.0,v2.1.0,2026-10-25T00:03:20Z,https://github.com/modelcontextprotocol/servers/releases/tag/v2.1.0,0,0
 mcp-servers,MCP reference servers,modelcontextprotocol/servers,mcp,2.0.0,v2.0.0,2026-10-19T06:46:48Z,https://github.com/modelcontextprotocol/servers/releases/tag/v2.0.0,1,0
 mcp-servers,MCP reference servers,modelcontextprotocol/servers,mcp,1.0.0,v1.0.0,2026-10-11T02:40:29Z,https://github.com/modelcontextprotocol/servers/releases/tag/v1.0.0,1,0
+mcp-typescript-sdk,MCP TypeScript SDK,modelcontextprotocol/typescript-sdk,mcp,2.5.0,v2.5.0,2026-12-08T15:44:59Z,https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0,0,0
 mcp-typescript-sdk,MCP TypeScript SDK,modelcontextprotocol/typescript-sdk,mcp,2.4.0,v2.4.0,2026-10-23T18:32:25Z,https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.4.0,0,0
 mcp-typescript-sdk,MCP TypeScript SDK,modelcontextprotocol/typescript-sdk,mcp,2.3.1,v2.3.1,2026-10-05T11:54:56Z,https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.3.1,0,0
 mcp-typescript-sdk,MCP TypeScript SDK,modelcontextprotocol/typescript-sdk,mcp,2.3.0,v2.3.0,2026-10-02T17:55:03Z,https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.3.0,0,0
@@ -2348,6 +2381,7 @@ mlx-lm,MLX LM,ml-explore/mlx-lm,runtime,0.27.1,v0.27.1,2025-09-04T16:03:49Z,http
 n8n,n8n,n8n-io/n8n,app,1.123.104,n8n@1.123.104,2026-12-07T08:46:08Z,https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.104,0,0
 n8n,n8n,n8n-io/n8n,app,2.50.8,n8n@2.50.8,2026-12-07T08:20:53Z,https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.8,0,0
 n8n,n8n,n8n-io/n8n,app,3.4.5,n8n@3.4.5,2026-12-07T08:19:29Z,https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.5,0,0
+n8n,n8n,n8n-io/n8n,app,3.5.4,n8n@3.5.4,2026-12-07T08:19:14Z,https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.4,0,0
 n8n,n8n,n8n-io/n8n,app,3.4.4,n8n@3.4.4,2026-12-04T08:19:45Z,https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.4,0,0
 n8n,n8n,n8n-io/n8n,app,2.50.7,n8n@2.50.7,2026-12-04T08:19:21Z,https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.7,0,0
 n8n,n8n,n8n-io/n8n,app,3.4.3,n8n@3.4.3,2026-12-03T09:05:19Z,https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.3,0,0
@@ -2488,6 +2522,7 @@ open-interpreter,Open Interpreter,openinterpreter/openinterpreter,agent,0.0.34,r
 open-interpreter,Open Interpreter,openinterpreter/openinterpreter,agent,0.0.30,rust-v0.0.30,2026-07-17T21:03:37Z,https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.30,0,0
 open-interpreter,Open Interpreter,openinterpreter/openinterpreter,agent,0.0.29,rust-v0.0.29,2026-07-17T10:56:29Z,https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.29,0,0
 open-interpreter,Open Interpreter,openinterpreter/openinterpreter,agent,0.0.28,rust-v0.0.28,2026-07-17T04:45:35Z,https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.28,0,0
+open-webui,Open WebUI,open-webui/open-webui,app,0.14.0,v0.14.0,2026-12-07T23:23:39Z,https://github.com/open-webui/open-webui/releases/tag/v0.14.0,0,0
 open-webui,Open WebUI,open-webui/open-webui,app,0.13.5,v0.13.5,2026-11-25T09:37:55Z,https://github.com/open-webui/open-webui/releases/tag/v0.13.5,0,0
 open-webui,Open WebUI,open-webui/open-webui,app,0.13.4,v0.13.4,2026-11-17T14:46:26Z,https://github.com/open-webui/open-webui/releases/tag/v0.13.4,0,0
 open-webui,Open WebUI,open-webui/open-webui,app,0.13.3,v0.13.3,2026-11-08T23:48:24Z,https://github.com/open-webui/open-webui/releases/tag/v0.13.3,0,0
@@ -2538,6 +2573,8 @@ openai-agents-python,OpenAI Agents SDK (Python),openai/openai-agents-python,sdk,
 openai-agents-python,OpenAI Agents SDK (Python),openai/openai-agents-python,sdk,0.18.2,v0.18.2,2026-07-11T01:07:46Z,https://github.com/openai/openai-agents-python/releases/tag/v0.18.2,0,0
 openai-agents-python,OpenAI Agents SDK (Python),openai/openai-agents-python,sdk,0.18.1,v0.18.1,2026-07-09T23:38:36Z,https://github.com/openai/openai-agents-python/releases/tag/v0.18.1,0,0
 openai-agents-python,OpenAI Agents SDK (Python),openai/openai-agents-python,sdk,0.18.0,v0.18.0,2026-07-07T06:01:55Z,https://github.com/openai/openai-agents-python/releases/tag/v0.18.0,0,0
+openai-cli,OpenAI CLI,openai/openai-cli,sdk,1.63.1,v1.63.1,2026-12-07T23:13:55Z,https://github.com/openai/openai-cli/releases/tag/v1.63.1,0,0
+openai-cli,OpenAI CLI,openai/openai-cli,sdk,1.63.0,v1.63.0,2026-12-07T20:02:23Z,https://github.com/openai/openai-cli/releases/tag/v1.63.0,0,0
 openai-cli,OpenAI CLI,openai/openai-cli,sdk,1.62.0,v1.62.0,2026-12-07T07:05:56Z,https://github.com/openai/openai-cli/releases/tag/v1.62.0,0,0
 openai-cli,OpenAI CLI,openai/openai-cli,sdk,1.61.0,v1.61.0,2026-12-05T07:21:41Z,https://github.com/openai/openai-cli/releases/tag/v1.61.0,0,0
 openai-cli,OpenAI CLI,openai/openai-cli,sdk,1.60.0,v1.60.0,2026-12-03T09:48:53Z,https://github.com/openai/openai-cli/releases/tag/v1.60.0,0,0
@@ -2673,6 +2710,7 @@ openai-node,OpenAI Node SDK,openai/openai-node,sdk,7.46.0,v7.46.0,2026-10-31T00:
 openai-node,OpenAI Node SDK,openai/openai-node,sdk,7.45.1,v7.45.1,2026-10-27T15:37:54Z,https://github.com/openai/openai-node/releases/tag/v7.45.1,0,0
 openai-node,OpenAI Node SDK,openai/openai-node,sdk,7.45.0,v7.45.0,2026-10-26T19:14:21Z,https://github.com/openai/openai-node/releases/tag/v7.45.0,0,0
 openai-node,OpenAI Node SDK,openai/openai-node,sdk,7.44.0,v7.44.0,2026-10-26T15:31:46Z,https://github.com/openai/openai-node/releases/tag/v7.44.0,0,1
+openai-python,OpenAI Python SDK,openai/openai-python,sdk,3.66.0,v3.66.0,2026-12-07T20:09:43Z,https://github.com/openai/openai-python/releases/tag/v3.66.0,0,0
 openai-python,OpenAI Python SDK,openai/openai-python,sdk,3.65.0,v3.65.0,2026-12-05T04:19:10Z,https://github.com/openai/openai-python/releases/tag/v3.65.0,0,0
 openai-python,OpenAI Python SDK,openai/openai-python,sdk,3.64.0,v3.64.0,2026-12-05T02:59:33Z,https://github.com/openai/openai-python/releases/tag/v3.64.0,0,1
 openai-python,OpenAI Python SDK,openai/openai-python,sdk,3.63.0,v3.63.0,2026-12-03T05:40:40Z,https://github.com/openai/openai-python/releases/tag/v3.63.0,0,0
@@ -2703,6 +2741,7 @@ openai-python,OpenAI Python SDK,openai/openai-python,sdk,3.42.1,v3.42.1,2026-11-
 openai-python,OpenAI Python SDK,openai/openai-python,sdk,3.42.0,v3.42.0,2026-10-31T00:26:41Z,https://github.com/openai/openai-python/releases/tag/v3.42.0,0,0
 openai-python,OpenAI Python SDK,openai/openai-python,sdk,3.41.0,v3.41.0,2026-10-28T22:26:54Z,https://github.com/openai/openai-python/releases/tag/v3.41.0,0,0
 openai-python,OpenAI Python SDK,openai/openai-python,sdk,3.40.0,v3.40.0,2026-10-27T15:37:52Z,https://github.com/openai/openai-python/releases/tag/v3.40.0,0,0
+opencode,OpenCode,anomalyco/opencode,agent,2.4.6,v2.4.6,2026-12-08T06:21:40Z,https://github.com/anomalyco/opencode/releases/tag/v2.4.6,0,0
 opencode,OpenCode,anomalyco/opencode,agent,2.4.5,v2.4.5,2026-12-04T23:55:08Z,https://github.com/anomalyco/opencode/releases/tag/v2.4.5,0,0
 opencode,OpenCode,anomalyco/opencode,agent,2.4.4,v2.4.4,2026-12-03T00:37:51Z,https://github.com/anomalyco/opencode/releases/tag/v2.4.4,0,0
 opencode,OpenCode,anomalyco/opencode,agent,2.4.3,v2.4.3,2026-11-29T19:38:33Z,https://github.com/anomalyco/opencode/releases/tag/v2.4.3,0,0
@@ -2729,6 +2768,7 @@ opencode,OpenCode,anomalyco/opencode,agent,1.19.1,v1.19.1,2026-10-15T19:19:45Z,h
 opencode,OpenCode,anomalyco/opencode,agent,1.19.0,v1.19.0,2026-10-11T01:39:22Z,https://github.com/anomalyco/opencode/releases/tag/v1.19.0,0,0
 opencode,OpenCode,anomalyco/opencode,agent,1.18.35,v1.18.35,2026-10-06T20:18:39Z,https://github.com/anomalyco/opencode/releases/tag/v1.18.35,0,0
 opencode,OpenCode,anomalyco/opencode,agent,1.18.34,v1.18.34,2026-09-30T22:39:45Z,https://github.com/anomalyco/opencode/releases/tag/v1.18.34,0,0
+openhands,OpenHands,OpenHands/OpenHands,agent,1.51.0,v1.51.0,2026-12-08T14:47:47Z,https://github.com/OpenHands/OpenHands/releases/tag/v1.51.0,0,0
 openhands,OpenHands,OpenHands/OpenHands,agent,1.50.0,v1.50.0,2026-12-07T10:13:23Z,https://github.com/OpenHands/OpenHands/releases/tag/v1.50.0,0,0
 openhands,OpenHands,OpenHands/OpenHands,agent,1.49.0,v1.49.0,2026-12-05T02:16:40Z,https://github.com/OpenHands/OpenHands/releases/tag/v1.49.0,0,0
 openhands,OpenHands,OpenHands/OpenHands,agent,1.48.0,v1.48.0,2026-12-02T20:38:26Z,https://github.com/OpenHands/OpenHands/releases/tag/v1.48.0,0,0
@@ -2816,6 +2856,8 @@ openrouter-ai-sdk-provider,OpenRouter AI SDK Provider,OpenRouterTeam/ai-sdk-prov
 openrouter-ai-sdk-provider,OpenRouter AI SDK Provider,OpenRouterTeam/ai-sdk-provider,sdk,2.2.4,2.2.4,2026-03-07T04:47:06Z,https://github.com/OpenRouterTeam/ai-sdk-provider/releases/tag/2.2.4,0,0
 openrouter-ai-sdk-provider,OpenRouter AI SDK Provider,OpenRouterTeam/ai-sdk-provider,sdk,2.2.3,2.2.3,2026-02-10T23:55:02Z,https://github.com/OpenRouterTeam/ai-sdk-provider/releases/tag/2.2.3,0,0
 openrouter-ai-sdk-provider,OpenRouter AI SDK Provider,OpenRouterTeam/ai-sdk-provider,sdk,2.2.2,2.2.2,2026-02-10T18:04:39Z,https://github.com/OpenRouterTeam/ai-sdk-provider/releases/tag/2.2.2,0,0
+opik,Opik,comet-ml/opik,eval,2.4.10,2.4.10,2026-12-08T15:36:35Z,https://github.com/comet-ml/opik/releases/tag/2.4.10,0,0
+opik,Opik,comet-ml/opik,eval,2.4.9,2.4.9,2026-12-08T09:41:59Z,https://github.com/comet-ml/opik/releases/tag/2.4.9,0,0
 opik,Opik,comet-ml/opik,eval,2.4.8,2.4.8,2026-12-07T09:53:20Z,https://github.com/comet-ml/opik/releases/tag/2.4.8,0,0
 opik,Opik,comet-ml/opik,eval,2.4.7,2.4.7,2026-12-04T12:46:26Z,https://github.com/comet-ml/opik/releases/tag/2.4.7,0,0
 opik,Opik,comet-ml/opik,eval,2.4.6,2.4.6,2026-12-04T12:35:20Z,https://github.com/comet-ml/opik/releases/tag/2.4.6,0,0
@@ -2891,6 +2933,7 @@ peft,PEFT,huggingface/peft,train,0.14.0,v0.14.0,2024-12-06T11:42:15Z,https://git
 peft,PEFT,huggingface/peft,train,0.13.2,v0.13.2,2024-10-11T11:45:40Z,https://github.com/huggingface/peft/releases/tag/v0.13.2,0,0
 peft,PEFT,huggingface/peft,train,0.13.1,v0.13.1,2024-10-08T12:29:45Z,https://github.com/huggingface/peft/releases/tag/v0.13.1,0,0
 peft,PEFT,huggingface/peft,train,0.13.0,v0.13.0,2024-09-25T12:11:01Z,https://github.com/huggingface/peft/releases/tag/v0.13.0,0,0
+phoenix,Arize Phoenix,Arize-ai/phoenix,eval,22.2.0,arize-phoenix-v22.2.0,2026-12-08T09:21:38Z,https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.2.0,0,0
 phoenix,Arize Phoenix,Arize-ai/phoenix,eval,22.1.0,arize-phoenix-v22.1.0,2026-11-26T07:57:33Z,https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.1.0,0,0
 phoenix,Arize Phoenix,Arize-ai/phoenix,eval,22.0.1,arize-phoenix-v22.0.1,2026-11-21T20:28:01Z,https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.0.1,0,0
 phoenix,Arize Phoenix,Arize-ai/phoenix,eval,22.0.0,arize-phoenix-v22.0.0,2026-11-20T05:14:18Z,https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.0.0,1,0
@@ -3043,6 +3086,7 @@ qdrant,Qdrant,qdrant/qdrant,data,1.15.5,v1.15.5,2025-09-30T12:23:50Z,https://git
 qdrant,Qdrant,qdrant/qdrant,data,1.15.4,v1.15.4,2025-08-27T11:24:04Z,https://github.com/qdrant/qdrant/releases/tag/v1.15.4,0,0
 qdrant,Qdrant,qdrant/qdrant,data,1.15.3,v1.15.3,2025-08-14T16:30:06Z,https://github.com/qdrant/qdrant/releases/tag/v1.15.3,0,0
 qdrant,Qdrant,qdrant/qdrant,data,1.15.2,v1.15.2,2025-08-11T18:04:43Z,https://github.com/qdrant/qdrant/releases/tag/v1.15.2,0,0
+qwen-code,Qwen Code,QwenLM/qwen-code,agent,0.29.6,v0.29.6,2026-12-07T16:11:35Z,https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6,0,0
 qwen-code,Qwen Code,QwenLM/qwen-code,agent,0.29.5,v0.29.5,2026-12-06T15:11:43Z,https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5,0,0
 qwen-code,Qwen Code,QwenLM/qwen-code,agent,0.29.4,v0.29.4,2026-12-04T01:10:38Z,https://github.com/QwenLM/qwen-code/releases/tag/v0.29.4,0,0
 qwen-code,Qwen Code,QwenLM/qwen-code,agent,0.29.3,v0.29.3,2026-12-03T04:05:06Z,https://github.com/QwenLM/qwen-code/releases/tag/v0.29.3,0,0
@@ -3133,6 +3177,7 @@ ramalama,RamaLama,containers/ramalama,runtime,0.12.3,v0.12.3,2025-09-28T17:02:10
 ramalama,RamaLama,containers/ramalama,runtime,0.12.2,v0.12.2,2025-09-11T01:29:45Z,https://github.com/containers/ramalama/releases/tag/v0.12.2,0,0
 ramalama,RamaLama,containers/ramalama,runtime,0.12.1,v0.12.1,2025-08-27T12:40:03Z,https://github.com/containers/ramalama/releases/tag/v0.12.1,0,0
 ramalama,RamaLama,containers/ramalama,runtime,0.12.0,v0.12.0,2025-08-15T09:33:37Z,https://github.com/containers/ramalama/releases/tag/v0.12.0,0,0
+semantic-kernel,Semantic Kernel (Python),microsoft/semantic-kernel,framework,1.48.0,python-1.48.0,2026-12-08T15:20:01Z,https://github.com/microsoft/semantic-kernel/releases/tag/python-1.48.0,0,0
 semantic-kernel,Semantic Kernel (Python),microsoft/semantic-kernel,framework,1.47.0,python-1.47.0,2026-11-05T10:19:23Z,https://github.com/microsoft/semantic-kernel/releases/tag/python-1.47.0,0,1
 semantic-kernel,Semantic Kernel (Python),microsoft/semantic-kernel,framework,1.46.0,python-1.46.0,2026-10-28T14:09:20Z,https://github.com/microsoft/semantic-kernel/releases/tag/python-1.46.0,0,0
 semantic-kernel,Semantic Kernel (Python),microsoft/semantic-kernel,framework,1.45.0,python-1.45.0,2026-10-06T12:54:47Z,https://github.com/microsoft/semantic-kernel/releases/tag/python-1.45.0,0,0
@@ -3295,6 +3340,7 @@ tokenizers,Tokenizers,huggingface/tokenizers,framework,0.19.0,v0.19.0,2024-04-17
 tokenizers,Tokenizers,huggingface/tokenizers,framework,0.15.2,v0.15.2,2024-02-12T02:35:06Z,https://github.com/huggingface/tokenizers/releases/tag/v0.15.2,0,0
 tokenizers,Tokenizers,huggingface/tokenizers,framework,0.15.1,v0.15.1,2024-01-22T16:49:29Z,https://github.com/huggingface/tokenizers/releases/tag/v0.15.1,0,0
 tokenizers,Tokenizers,huggingface/tokenizers,framework,0.15.0,v0.15.0,2023-11-14T19:06:30Z,https://github.com/huggingface/tokenizers/releases/tag/v0.15.0,0,0
+transformers,Transformers,huggingface/transformers,framework,5.27.0,v5.27.0,2026-12-07T17:05:26Z,https://github.com/huggingface/transformers/releases/tag/v5.27.0,0,1
 transformers,Transformers,huggingface/transformers,framework,5.26.0,v5.26.0,2026-12-04T02:09:29Z,https://github.com/huggingface/transformers/releases/tag/v5.26.0,0,1
 transformers,Transformers,huggingface/transformers,framework,5.25.1,v5.25.1,2026-12-02T17:30:34Z,https://github.com/huggingface/transformers/releases/tag/v5.25.1,0,0
 transformers,Transformers,huggingface/transformers,framework,5.25.0,v5.25.0,2026-12-01T18:05:19Z,https://github.com/huggingface/transformers/releases/tag/v5.25.0,0,1
@@ -3417,6 +3463,7 @@ vercel-ai-sdk,Vercel AI SDK,vercel/ai,framework,6.0.332,ai@6.0.332,2026-11-13T23
 vercel-ai-sdk,Vercel AI SDK,vercel/ai,framework,5.0.290,ai@5.0.290,2026-11-13T23:43:05Z,https://github.com/vercel/ai/releases/tag/ai%405.0.290,0,0
 vercel-ai-sdk,Vercel AI SDK,vercel/ai,framework,7.0.173,ai@7.0.173,2026-11-13T22:34:02Z,https://github.com/vercel/ai/releases/tag/ai%407.0.173,0,0
 vercel-ai-sdk,Vercel AI SDK,vercel/ai,framework,7.0.172,ai@7.0.172,2026-11-13T05:57:52Z,https://github.com/vercel/ai/releases/tag/ai%407.0.172,0,0
+vllm,vLLM,vllm-project/vllm,runtime,0.35.0,v0.35.0,2026-12-08T11:07:57Z,https://github.com/vllm-project/vllm/releases/tag/v0.35.0,0,1
 vllm,vLLM,vllm-project/vllm,runtime,0.34.0,v0.34.0,2026-11-16T23:22:00Z,https://github.com/vllm-project/vllm/releases/tag/v0.34.0,0,1
 vllm,vLLM,vllm-project/vllm,runtime,0.32.0,v0.32.0,2026-10-18T06:50:48Z,https://github.com/vllm-project/vllm/releases/tag/v0.32.0,0,1
 vllm,vLLM,vllm-project/vllm,runtime,0.31.0,v0.31.0,2026-10-05T06:44:55Z,https://github.com/vllm-project/vllm/releases/tag/v0.31.0,0,1
@@ -3457,6 +3504,8 @@ weave,W&B Weave,wandb/weave,eval,0.52.43,v0.52.43,2026-06-15T21:31:45Z,https://g
 weave,W&B Weave,wandb/weave,eval,0.52.42,v0.52.42,2026-06-02T03:31:19Z,https://github.com/wandb/weave/releases/tag/v0.52.42,0,0
 weave,W&B Weave,wandb/weave,eval,0.52.41,v0.52.41,2026-05-28T23:30:10Z,https://github.com/wandb/weave/releases/tag/v0.52.41,0,0
 weave,W&B Weave,wandb/weave,eval,0.52.40,v0.52.40,2026-05-14T03:49:20Z,https://github.com/wandb/weave/releases/tag/v0.52.40,0,0
+weaviate,Weaviate,weaviate/weaviate,data,1.41.2,v1.41.2,2026-12-08T15:53:58Z,https://github.com/weaviate/weaviate/releases/tag/v1.41.2,0,0
+weaviate,Weaviate,weaviate/weaviate,data,1.40.11,v1.40.11,2026-12-08T15:52:03Z,https://github.com/weaviate/weaviate/releases/tag/v1.40.11,0,0
 weaviate,Weaviate,weaviate/weaviate,data,1.41.1,v1.41.1,2026-12-04T20:03:08Z,https://github.com/weaviate/weaviate/releases/tag/v1.41.1,0,0
 weaviate,Weaviate,weaviate/weaviate,data,1.40.10,v1.40.10,2026-12-04T16:43:21Z,https://github.com/weaviate/weaviate/releases/tag/v1.40.10,0,0
 weaviate,Weaviate,weaviate/weaviate,data,1.40.9,v1.40.9,2026-12-04T08:10:21Z,https://github.com/weaviate/weaviate/releases/tag/v1.40.9,0,0
