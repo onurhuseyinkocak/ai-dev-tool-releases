@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T19:31:55.758Z",
+ "generated": "2026-12-14T21:33:32.880Z",
  "page": "https://vibecodingturkey.com/releases",
  "tools": [
   {
@@ -178,8 +178,16 @@
    "repo": "agno-agi/agno",
    "kind": "framework",
    "page": "https://vibecodingturkey.com/releases/agno",
-   "median_gap_days": 3.287476851851852,
+   "median_gap_days": 2.9799074074074072,
    "releases": [
+    {
+     "version": "3.3.4",
+     "tag": "v3.3.4",
+     "date": "2026-12-14T15:40:41Z",
+     "url": "https://github.com/agno-agi/agno/releases/tag/v3.3.4",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "3.3.3",
      "tag": "v3.3.3",
@@ -550,8 +558,16 @@
    "repo": "anthropics/anthropic-sdk-go",
    "kind": "sdk",
    "page": "https://vibecodingturkey.com/releases/anthropic-sdk-go",
-   "median_gap_days": 2.0205439814814814,
+   "median_gap_days": 2.038917824074074,
    "releases": [
+    {
+     "version": "2.22.0",
+     "tag": "v2.22.0",
+     "date": "2026-12-14T20:12:19Z",
+     "url": "https://github.com/anthropics/anthropic-sdk-go/releases/tag/v2.22.0",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "2.21.0",
      "tag": "v2.21.0",
@@ -768,8 +784,16 @@
    "repo": "anthropics/anthropic-sdk-java",
    "kind": "sdk",
    "page": "https://vibecodingturkey.com/releases/anthropic-sdk-java",
-   "median_gap_days": 1.8237615740740742,
+   "median_gap_days": 2.0202314814814812,
    "releases": [
+    {
+     "version": "3.22.0",
+     "tag": "v3.22.0",
+     "date": "2026-12-14T20:13:42Z",
+     "url": "https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.22.0",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "3.21.0",
      "tag": "v3.21.0",
@@ -994,8 +1018,16 @@
    "repo": "anthropics/anthropic-sdk-python",
    "kind": "sdk",
    "page": "https://vibecodingturkey.com/releases/anthropic-sdk-python",
-   "median_gap_days": 1.8203125,
+   "median_gap_days": 2.020474537037037,
    "releases": [
+    {
+     "version": "2.21.0",
+     "tag": "v2.21.0",
+     "date": "2026-12-14T20:12:18Z",
+     "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "2.20.0",
      "tag": "v2.20.0",
@@ -1228,8 +1260,16 @@
    "repo": "anthropics/anthropic-sdk-typescript",
    "kind": "sdk",
    "page": "https://vibecodingturkey.com/releases/anthropic-sdk-typescript",
-   "median_gap_days": 1.8216898148148148,
+   "median_gap_days": 2.023084490740741,
    "releases": [
+    {
+     "version": "1.21.0",
+     "tag": "sdk-v1.21.0",
+     "date": "2026-12-14T20:12:50Z",
+     "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.21.0",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "1.20.0",
      "tag": "sdk-v1.20.0",
@@ -1812,6 +1852,14 @@
    "page": "https://vibecodingturkey.com/releases/axolotl",
    "median_gap_days": 19.952685185185185,
    "releases": [
+    {
+     "version": "0.22.0",
+     "tag": "v0.22.0",
+     "date": "2026-12-14T10:43:31Z",
+     "url": "https://github.com/axolotl-ai-cloud/axolotl/releases/tag/v0.22.0",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "0.21.1",
      "tag": "v0.21.1",
@@ -3024,8 +3072,16 @@
    "repo": "anthropics/claude-agent-sdk-typescript",
    "kind": "sdk",
    "page": "https://vibecodingturkey.com/releases/claude-agent-sdk-typescript",
-   "median_gap_days": 1.0377372685185184,
+   "median_gap_days": 1.0572916666666665,
    "releases": [
+    {
+     "version": "0.3.347",
+     "tag": "v0.3.347",
+     "date": "2026-12-14T19:55:14Z",
+     "url": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.347",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "0.3.346",
      "tag": "v0.3.346",
@@ -3290,8 +3346,16 @@
    "repo": "anthropics/claude-code",
    "kind": "agent",
    "page": "https://vibecodingturkey.com/releases/claude-code",
-   "median_gap_days": 1.0377604166666665,
+   "median_gap_days": 1.0575231481481482,
    "releases": [
+    {
+     "version": "2.1.347",
+     "tag": "v2.1.347",
+     "date": "2026-12-14T19:55:28Z",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "2.1.346",
      "tag": "v2.1.346",
@@ -4149,6 +4213,14 @@
    "median_gap_days": 6.702881944444444,
    "releases": [
     {
+     "version": "1.6.13",
+     "tag": "v1.6.13",
+     "date": "2026-12-13T23:19:02Z",
+     "url": "https://github.com/topoteretes/cognee/releases/tag/v1.6.13",
+     "major": false,
+     "breaking": false
+    },
+    {
      "version": "1.6.12",
      "tag": "v1.6.12",
      "date": "2026-12-04T17:22:01Z",
@@ -4924,6 +4996,14 @@
    "page": "https://vibecodingturkey.com/releases/copilot-cli",
    "median_gap_days": 1.1892361111111112,
    "releases": [
+    {
+     "version": "1.0.126",
+     "tag": "v1.0.126",
+     "date": "2026-12-14T17:03:48Z",
+     "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "1.0.125",
      "tag": "v1.0.125",
@@ -6888,8 +6968,16 @@
    "repo": "e2b-dev/E2B",
    "kind": "sdk",
    "page": "https://vibecodingturkey.com/releases/e2b",
-   "median_gap_days": 2.3692881944444446,
+   "median_gap_days": 3.171597222222222,
    "releases": [
+    {
+     "version": "2.68.0",
+     "tag": "e2b@2.68.0",
+     "date": "2026-12-14T15:25:46Z",
+     "url": "https://github.com/e2b-dev/E2B/releases/tag/e2b%402.68.0",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "2.67.1",
      "tag": "e2b@2.67.1",
@@ -8160,6 +8248,14 @@
    "page": "https://vibecodingturkey.com/releases/google-adk-java",
    "median_gap_days": 13.968055555555555,
    "releases": [
+    {
+     "version": "2.0.0",
+     "tag": "v2.0.0",
+     "date": "2026-12-14T12:27:31Z",
+     "url": "https://github.com/google/adk-java/releases/tag/v2.0.0",
+     "major": true,
+     "breaking": true
+    },
     {
      "version": "1.16.0",
      "tag": "v1.16.0",
@@ -13204,8 +13300,16 @@
    "repo": "langchain-ai/langgraphjs",
    "kind": "framework",
    "page": "https://vibecodingturkey.com/releases/langgraphjs",
-   "median_gap_days": 3.085902777777778,
+   "median_gap_days": 2.8777025462962964,
    "releases": [
+    {
+     "version": "1.8.1",
+     "tag": "@langchain/langgraph@1.8.1",
+     "date": "2026-12-14T19:11:37Z",
+     "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph%401.8.1",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "1.8.0",
      "tag": "@langchain/langgraph@1.8.0",
@@ -14212,8 +14316,48 @@
    "repo": "ggml-org/llama.cpp",
    "kind": "runtime",
    "page": "https://vibecodingturkey.com/releases/llama-cpp",
-   "median_gap_days": 0.03175925925925926,
+   "median_gap_days": 0.026070601851851852,
    "releases": [
+    {
+     "version": "b13269",
+     "tag": "b13269",
+     "date": "2026-12-14T18:29:05Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13269",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13267",
+     "tag": "b13267",
+     "date": "2026-12-14T15:03:36Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13267",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13265",
+     "tag": "b13265",
+     "date": "2026-12-14T13:08:37Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13265",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13264",
+     "tag": "b13264",
+     "date": "2026-12-14T12:48:10Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13264",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13263",
+     "tag": "b13263",
+     "date": "2026-12-14T11:55:10Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13263",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "b13171",
      "tag": "b13171",
@@ -19717,6 +19861,14 @@
    "median_gap_days": 6.498559027777778,
    "releases": [
     {
+     "version": "3.14.0",
+     "tag": "rmcp-v3.14.0",
+     "date": "2026-12-14T15:00:21Z",
+     "url": "https://github.com/modelcontextprotocol/rust-sdk/releases/tag/rmcp-v3.14.0",
+     "major": false,
+     "breaking": false
+    },
+    {
      "version": "3.13.0",
      "tag": "rmcp-v3.13.0",
      "date": "2026-12-09T14:54:08Z",
@@ -20630,8 +20782,24 @@
    "repo": "mlflow/mlflow",
    "kind": "eval",
    "page": "https://vibecodingturkey.com/releases/mlflow",
-   "median_gap_days": 14.10634837962963,
+   "median_gap_days": 12.851174768518518,
    "releases": [
+    {
+     "version": "3.8.3",
+     "tag": "v3.8.3",
+     "date": "2026-12-14T09:52:13Z",
+     "url": "https://github.com/mlflow/mlflow/releases/tag/v3.8.3",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "3.12.2",
+     "tag": "v3.12.2",
+     "date": "2026-12-14T09:51:14Z",
+     "url": "https://github.com/mlflow/mlflow/releases/tag/v3.12.2",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "3.12.1",
      "tag": "v3.12.1",
@@ -21164,8 +21332,48 @@
    "repo": "n8n-io/n8n",
    "kind": "app",
    "page": "https://vibecodingturkey.com/releases/n8n",
-   "median_gap_days": 0.01949652777777778,
+   "median_gap_days": 0.016591435185185185,
    "releases": [
+    {
+     "version": "2.50.11",
+     "tag": "n8n@2.50.11",
+     "date": "2026-12-14T08:23:18Z",
+     "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.11",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "3.5.8",
+     "tag": "n8n@3.5.8",
+     "date": "2026-12-14T08:20:25Z",
+     "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.8",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "1.123.108",
+     "tag": "n8n@1.123.108",
+     "date": "2026-12-14T07:42:22Z",
+     "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.108",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "2.50.10",
+     "tag": "n8n@2.50.10",
+     "date": "2026-12-14T07:19:50Z",
+     "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.10",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "3.5.7",
+     "tag": "n8n@3.5.7",
+     "date": "2026-12-14T06:57:37Z",
+     "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.7",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "3.5.6",
      "tag": "n8n@3.5.6",
@@ -23599,6 +23807,14 @@
    "median_gap_days": 1.2474826388888889,
    "releases": [
     {
+     "version": "5.3.0",
+     "tag": "v5.3.0",
+     "date": "2026-12-14T15:37:48Z",
+     "url": "https://github.com/openai/openai-java/releases/tag/v5.3.0",
+     "major": false,
+     "breaking": false
+    },
+    {
      "version": "5.2.0",
      "tag": "v5.2.0",
      "date": "2026-12-12T04:38:06Z",
@@ -24114,6 +24330,14 @@
    "page": "https://vibecodingturkey.com/releases/openai-python",
    "median_gap_days": 1.0395659722222224,
    "releases": [
+    {
+     "version": "3.69.0",
+     "tag": "v3.69.0",
+     "date": "2026-12-14T15:30:50Z",
+     "url": "https://github.com/openai/openai-python/releases/tag/v3.69.0",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "3.68.0",
      "tag": "v3.68.0",
@@ -25056,8 +25280,16 @@
    "repo": "traceloop/openllmetry",
    "kind": "eval",
    "page": "https://vibecodingturkey.com/releases/openllmetry",
-   "median_gap_days": 2.529403935185185,
+   "median_gap_days": 3.006232638888889,
    "releases": [
+    {
+     "version": "0.64.1",
+     "tag": "0.64.1",
+     "date": "2026-12-14T14:29:14Z",
+     "url": "https://github.com/traceloop/openllmetry/releases/tag/0.64.1",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "0.64.0",
      "tag": "0.64.0",
@@ -25406,6 +25638,30 @@
    "page": "https://vibecodingturkey.com/releases/opik",
    "median_gap_days": 0.24649884259259258,
    "releases": [
+    {
+     "version": "2.4.21",
+     "tag": "2.4.21",
+     "date": "2026-12-14T14:01:01Z",
+     "url": "https://github.com/comet-ml/opik/releases/tag/2.4.21",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "2.4.20",
+     "tag": "2.4.20",
+     "date": "2026-12-14T10:47:56Z",
+     "url": "https://github.com/comet-ml/opik/releases/tag/2.4.20",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "2.4.19",
+     "tag": "2.4.19",
+     "date": "2026-12-14T08:19:57Z",
+     "url": "https://github.com/comet-ml/opik/releases/tag/2.4.19",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "2.4.18",
      "tag": "2.4.18",
