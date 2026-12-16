@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T00:45:39.149Z",
+ "generated": "2026-12-16T15:40:23.668Z",
  "page": "https://vibecodingturkey.com/releases",
  "tools": [
   {
@@ -1688,7 +1688,7 @@
    "repo": "assistant-ui/assistant-ui",
    "kind": "framework",
    "page": "https://vibecodingturkey.com/releases/assistant-ui",
-   "median_gap_days": 3.624577546296296,
+   "median_gap_days": 3.413032407407407,
    "releases": [
     {
      "version": "0.15.40",
@@ -4622,8 +4622,24 @@
    "repo": "upstash/context7",
    "kind": "mcp",
    "page": "https://vibecodingturkey.com/releases/context7",
-   "median_gap_days": 2.057945601851852,
+   "median_gap_days": 1.2697858796296297,
    "releases": [
+    {
+     "version": "4.9.13",
+     "tag": "@upstash/context7-mcp@4.9.13",
+     "date": "2026-12-16T13:30:29Z",
+     "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.13",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "4.9.12",
+     "tag": "@upstash/context7-mcp@4.9.12",
+     "date": "2026-12-16T10:59:30Z",
+     "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.12",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "4.9.11",
      "tag": "@upstash/context7-mcp@4.9.11",
@@ -5058,8 +5074,16 @@
    "repo": "github/copilot-cli",
    "kind": "agent",
    "page": "https://vibecodingturkey.com/releases/copilot-cli",
-   "median_gap_days": 1.1892361111111112,
+   "median_gap_days": 1.1416666666666666,
    "releases": [
+    {
+     "version": "1.0.128",
+     "tag": "v1.0.128",
+     "date": "2026-12-16T13:07:11Z",
+     "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.128",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "1.0.127",
      "tag": "v1.0.127",
@@ -5332,8 +5356,16 @@
    "repo": "CopilotKit/CopilotKit",
    "kind": "framework",
    "page": "https://vibecodingturkey.com/releases/copilotkit",
-   "median_gap_days": 2.8648842592592594,
+   "median_gap_days": 2.8894618055555554,
    "releases": [
+    {
+     "version": "1.93.0",
+     "tag": "v1.93.0",
+     "date": "2026-12-16T00:51:51Z",
+     "url": "https://github.com/CopilotKit/CopilotKit/releases/tag/v1.93.0",
+     "major": false,
+     "breaking": true
+    },
     {
      "version": "1.92.1",
      "tag": "v1.92.1",
@@ -11172,8 +11204,16 @@
    "repo": "UKGovernmentBEIS/inspect_ai",
    "kind": "eval",
    "page": "https://vibecodingturkey.com/releases/inspect-ai",
-   "median_gap_days": 3.0908333333333333,
+   "median_gap_days": 3.141851851851852,
    "releases": [
+    {
+     "version": "0.3.298",
+     "tag": "0.3.298",
+     "date": "2026-12-16T13:53:21Z",
+     "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.298",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "0.3.297",
      "tag": "0.3.297",
@@ -14524,8 +14564,112 @@
    "repo": "ggml-org/llama.cpp",
    "kind": "runtime",
    "page": "https://vibecodingturkey.com/releases/llama-cpp",
-   "median_gap_days": 0.013200231481481481,
+   "median_gap_days": 0.020752314814814814,
    "releases": [
+    {
+     "version": "b13375",
+     "tag": "b13375",
+     "date": "2026-12-16T15:30:15Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13375",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13373",
+     "tag": "b13373",
+     "date": "2026-12-16T13:15:57Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13373",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13372",
+     "tag": "b13372",
+     "date": "2026-12-16T12:39:39Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13372",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13370",
+     "tag": "b13370",
+     "date": "2026-12-16T12:08:39Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13370",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13369",
+     "tag": "b13369",
+     "date": "2026-12-16T11:31:48Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13369",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13368",
+     "tag": "b13368",
+     "date": "2026-12-16T10:53:23Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13368",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "v1.2.0",
+     "tag": "v1.2.0",
+     "date": "2026-12-16T10:52:54Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13364",
+     "tag": "b13364",
+     "date": "2026-12-16T10:19:24Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13364",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13363",
+     "tag": "b13363",
+     "date": "2026-12-16T09:58:25Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13363",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13362",
+     "tag": "b13362",
+     "date": "2026-12-16T09:44:04Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13362",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13361",
+     "tag": "b13361",
+     "date": "2026-12-16T06:00:33Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13361",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13360",
+     "tag": "b13360",
+     "date": "2026-12-16T04:34:03Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13360",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13359",
+     "tag": "b13359",
+     "date": "2026-12-16T04:04:54Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13359",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "b13358",
      "tag": "b13358",
@@ -19267,6 +19411,14 @@
    "median_gap_days": 11.314207175925926,
    "releases": [
     {
+     "version": "1.10.0",
+     "tag": "v1.10.0",
+     "date": "2026-12-16T08:45:17Z",
+     "url": "https://github.com/mark3labs/mcp-go/releases/tag/v1.10.0",
+     "major": false,
+     "breaking": false
+    },
+    {
      "version": "1.9.0",
      "tag": "v1.9.0",
      "date": "2026-12-11T13:30:53Z",
@@ -20805,6 +20957,14 @@
    "median_gap_days": 9.501267361111111,
    "releases": [
     {
+     "version": "3.0.8",
+     "tag": "v3.0.8",
+     "date": "2026-12-16T04:03:10Z",
+     "url": "https://github.com/milvus-io/milvus/releases/tag/v3.0.8",
+     "major": false,
+     "breaking": false
+    },
+    {
      "version": "2.6.28",
      "tag": "v2.6.28",
      "date": "2026-12-09T03:54:49Z",
@@ -20988,8 +21148,32 @@
    "repo": "mistralai/client-python",
    "kind": "sdk",
    "page": "https://vibecodingturkey.com/releases/mistral-python",
-   "median_gap_days": 4.153327546296296,
+   "median_gap_days": 4.261568287037037,
    "releases": [
+    {
+     "version": "3.12.0",
+     "tag": "v3.12.0",
+     "date": "2026-12-16T08:54:24Z",
+     "url": "https://github.com/mistralai/client-python/releases/tag/v3.12.0",
+     "major": false,
+     "breaking": true
+    },
+    {
+     "version": "3.11.0",
+     "tag": "v3.11.0",
+     "date": "2026-12-16T08:54:22Z",
+     "url": "https://github.com/mistralai/client-python/releases/tag/v3.11.0",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "3.10.0",
+     "tag": "v3.10.0",
+     "date": "2026-12-16T08:54:21Z",
+     "url": "https://github.com/mistralai/client-python/releases/tag/v3.10.0",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "3.9.0",
      "tag": "v3.9.0",
@@ -21708,8 +21892,40 @@
    "repo": "n8n-io/n8n",
    "kind": "app",
    "page": "https://vibecodingturkey.com/releases/n8n",
-   "median_gap_days": 0.019502314814814813,
+   "median_gap_days": 0.01754050925925926,
    "releases": [
+    {
+     "version": "2.50.14",
+     "tag": "n8n@2.50.14",
+     "date": "2026-12-16T09:35:32Z",
+     "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.14",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "3.6.5",
+     "tag": "n8n@3.6.5",
+     "date": "2026-12-16T08:43:07Z",
+     "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.5",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "1.123.110",
+     "tag": "n8n@1.123.110",
+     "date": "2026-12-16T08:40:17Z",
+     "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.110",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "2.50.13",
+     "tag": "n8n@2.50.13",
+     "date": "2026-12-16T08:20:52Z",
+     "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.13",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "1.123.109",
      "tag": "n8n@1.123.109",
@@ -23941,6 +24157,22 @@
    "median_gap_days": 0.9462615740740741,
    "releases": [
     {
+     "version": "4.11.0",
+     "tag": "v4.11.0",
+     "date": "2026-12-16T07:44:09Z",
+     "url": "https://github.com/openai/openai-go/releases/tag/v4.11.0",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "4.10.0",
+     "tag": "v4.10.0",
+     "date": "2026-12-16T02:22:42Z",
+     "url": "https://github.com/openai/openai-go/releases/tag/v4.10.0",
+     "major": false,
+     "breaking": false
+    },
+    {
      "version": "4.9.0",
      "tag": "v4.9.0",
      "date": "2026-12-15T20:29:33Z",
@@ -24220,8 +24452,24 @@
    "repo": "openai/openai-java",
    "kind": "sdk",
    "page": "https://vibecodingturkey.com/releases/openai-java",
-   "median_gap_days": 1.2474826388888889,
+   "median_gap_days": 1.1921180555555555,
    "releases": [
+    {
+     "version": "5.6.0",
+     "tag": "v5.6.0",
+     "date": "2026-12-16T07:06:15Z",
+     "url": "https://github.com/openai/openai-java/releases/tag/v5.6.0",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "5.5.0",
+     "tag": "v5.5.0",
+     "date": "2026-12-16T02:36:44Z",
+     "url": "https://github.com/openai/openai-java/releases/tag/v5.5.0",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "5.4.0",
      "tag": "v5.4.0",
@@ -24486,8 +24734,24 @@
    "repo": "openai/openai-node",
    "kind": "sdk",
    "page": "https://vibecodingturkey.com/releases/openai-node",
-   "median_gap_days": 1.1655497685185185,
+   "median_gap_days": 1.142986111111111,
    "releases": [
+    {
+     "version": "7.76.0",
+     "tag": "v7.76.0",
+     "date": "2026-12-16T06:50:40Z",
+     "url": "https://github.com/openai/openai-node/releases/tag/v7.76.0",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "7.75.0",
+     "tag": "v7.75.0",
+     "date": "2026-12-16T01:54:13Z",
+     "url": "https://github.com/openai/openai-node/releases/tag/v7.75.0",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "7.74.1",
      "tag": "v7.74.1",
@@ -24760,8 +25024,24 @@
    "repo": "openai/openai-python",
    "kind": "sdk",
    "page": "https://vibecodingturkey.com/releases/openai-python",
-   "median_gap_days": 1.0395659722222224,
+   "median_gap_days": 1.0974594907407407,
    "releases": [
+    {
+     "version": "3.71.0",
+     "tag": "v3.71.0",
+     "date": "2026-12-16T06:52:09Z",
+     "url": "https://github.com/openai/openai-python/releases/tag/v3.71.0",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "3.70.0",
+     "tag": "v3.70.0",
+     "date": "2026-12-16T01:52:35Z",
+     "url": "https://github.com/openai/openai-python/releases/tag/v3.70.0",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "3.69.1",
      "tag": "v3.69.1",
@@ -26076,8 +26356,24 @@
    "repo": "comet-ml/opik",
    "kind": "eval",
    "page": "https://vibecodingturkey.com/releases/opik",
-   "median_gap_days": 0.24649884259259258,
+   "median_gap_days": 0.19949652777777777,
    "releases": [
+    {
+     "version": "2.4.26",
+     "tag": "2.4.26",
+     "date": "2026-12-16T13:09:47Z",
+     "url": "https://github.com/comet-ml/opik/releases/tag/2.4.26",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "2.4.25",
+     "tag": "2.4.25",
+     "date": "2026-12-16T11:00:12Z",
+     "url": "https://github.com/comet-ml/opik/releases/tag/2.4.25",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "2.4.24",
      "tag": "2.4.24",
