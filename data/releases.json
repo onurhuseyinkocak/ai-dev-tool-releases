@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T11:17:15.935Z",
+ "generated": "2026-12-18T10:49:42.146Z",
  "page": "https://vibecodingturkey.com/releases",
  "tools": [
   {
@@ -1728,8 +1728,16 @@
    "repo": "assistant-ui/assistant-ui",
    "kind": "framework",
    "page": "https://vibecodingturkey.com/releases/assistant-ui",
-   "median_gap_days": 3.413032407407407,
+   "median_gap_days": 3.624577546296296,
    "releases": [
+    {
+     "version": "0.15.41",
+     "tag": "@assistant-ui/react@0.15.41",
+     "date": "2026-12-18T08:55:45Z",
+     "url": "https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/react%400.15.41",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "0.15.40",
      "tag": "@assistant-ui/react@0.15.40",
@@ -2727,6 +2735,14 @@
    "median_gap_days": 9.934716435185186,
    "releases": [
     {
+     "version": "1.17.0",
+     "tag": "chrome-devtools-mcp-v1.17.0",
+     "date": "2026-12-17T15:50:49Z",
+     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.17.0",
+     "major": false,
+     "breaking": false
+    },
+    {
      "version": "1.16.0",
      "tag": "chrome-devtools-mcp-v1.16.0",
      "date": "2026-12-09T14:53:12Z",
@@ -2910,8 +2926,16 @@
    "repo": "anthropics/claude-agent-sdk-python",
    "kind": "sdk",
    "page": "https://vibecodingturkey.com/releases/claude-agent-sdk-python",
-   "median_gap_days": 1.4764351851851854,
+   "median_gap_days": 1.1169386574074074,
    "releases": [
+    {
+     "version": "0.2.199",
+     "tag": "v0.2.199",
+     "date": "2026-12-17T19:27:35Z",
+     "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.199",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "0.2.198",
      "tag": "v0.2.198",
@@ -3152,8 +3176,16 @@
    "repo": "anthropics/claude-agent-sdk-typescript",
    "kind": "sdk",
    "page": "https://vibecodingturkey.com/releases/claude-agent-sdk-typescript",
-   "median_gap_days": 1.0095833333333333,
+   "median_gap_days": 0.9973148148148148,
    "releases": [
+    {
+     "version": "0.3.352",
+     "tag": "v0.3.352",
+     "date": "2026-12-17T18:34:33Z",
+     "url": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.352",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "0.3.351",
      "tag": "v0.3.351",
@@ -3458,8 +3490,16 @@
    "repo": "anthropics/claude-code",
    "kind": "agent",
    "page": "https://vibecodingturkey.com/releases/claude-code",
-   "median_gap_days": 1.0103530092592594,
+   "median_gap_days": 0.9976446759259259,
    "releases": [
+    {
+     "version": "2.1.352",
+     "tag": "v2.1.352",
+     "date": "2026-12-17T18:35:15Z",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "2.1.351",
      "tag": "v2.1.351",
@@ -4131,6 +4171,14 @@
    "median_gap_days": 1.9640972222222222,
    "releases": [
     {
+     "version": "0.179.0",
+     "tag": "rust-v0.179.0",
+     "date": "2026-12-17T22:51:58Z",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+     "major": false,
+     "breaking": false
+    },
+    {
      "version": "0.178.0",
      "tag": "rust-v0.178.0",
      "date": "2026-12-15T22:13:51Z",
@@ -4378,8 +4426,16 @@
    "repo": "topoteretes/cognee",
    "kind": "framework",
    "page": "https://vibecodingturkey.com/releases/cognee",
-   "median_gap_days": 5.956076388888889,
+   "median_gap_days": 5.937146990740741,
    "releases": [
+    {
+     "version": "1.6.16",
+     "tag": "v1.6.16",
+     "date": "2026-12-17T23:23:22Z",
+     "url": "https://github.com/topoteretes/cognee/releases/tag/v1.6.16",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "1.6.15",
      "tag": "v1.6.15",
@@ -6106,8 +6162,16 @@
    "repo": "charmbracelet/crush",
    "kind": "agent",
    "page": "https://vibecodingturkey.com/releases/crush",
-   "median_gap_days": 6.080613425925926,
+   "median_gap_days": 6.5228472222222225,
    "releases": [
+    {
+     "version": "1.1.0",
+     "tag": "v1.1.0",
+     "date": "2026-12-17T16:55:50Z",
+     "url": "https://github.com/charmbracelet/crush/releases/tag/v1.1.0",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "1.0.0",
      "tag": "v1.0.0",
@@ -7809,6 +7873,14 @@
    "median_gap_days": 5.683107638888889,
    "releases": [
     {
+     "version": "0.13.3",
+     "tag": "v0.13.3",
+     "date": "2026-12-17T20:39:58Z",
+     "url": "https://github.com/GLips/Figma-Context-MCP/releases/tag/v0.13.3",
+     "major": false,
+     "breaking": false
+    },
+    {
      "version": "0.13.2",
      "tag": "v0.13.2",
      "date": "2026-06-18T16:38:25Z",
@@ -8149,6 +8221,14 @@
    "median_gap_days": 6.9673032407407405,
    "releases": [
     {
+     "version": "0.74.1",
+     "tag": "v0.74.1",
+     "date": "2026-12-17T20:49:21Z",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
+     "major": false,
+     "breaking": false
+    },
+    {
      "version": "0.74.0",
      "tag": "v0.74.0",
      "date": "2026-12-15T21:16:30Z",
@@ -8366,6 +8446,14 @@
    "page": "https://vibecodingturkey.com/releases/github-mcp-server",
    "median_gap_days": 7.8367708333333335,
    "releases": [
+    {
+     "version": "2.4.1",
+     "tag": "v2.4.1",
+     "date": "2026-12-17T13:32:37Z",
+     "url": "https://github.com/github/github-mcp-server/releases/tag/v2.4.1",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "2.3.0",
      "tag": "v2.3.0",
@@ -8722,6 +8810,22 @@
    "page": "https://vibecodingturkey.com/releases/google-adk-python",
    "median_gap_days": 6.101481481481482,
    "releases": [
+    {
+     "version": "1.40.0",
+     "tag": "v1.40.0",
+     "date": "2026-12-18T01:52:40Z",
+     "url": "https://github.com/google/adk-python/releases/tag/v1.40.0",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "2.17.1",
+     "tag": "v2.17.1",
+     "date": "2026-12-17T23:22:02Z",
+     "url": "https://github.com/google/adk-python/releases/tag/v2.17.1",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "2.17.0",
      "tag": "v2.17.0",
@@ -9781,6 +9885,14 @@
    "median_gap_days": 5.0171875,
    "releases": [
     {
+     "version": "1.64.0",
+     "tag": "v1.64.0",
+     "date": "2026-12-17T17:58:54Z",
+     "url": "https://github.com/aaif-goose/goose/releases/tag/v1.64.0",
+     "major": false,
+     "breaking": false
+    },
+    {
      "version": "1.63.0",
      "tag": "v1.63.0",
      "date": "2026-12-10T16:52:13Z",
@@ -10169,6 +10281,14 @@
    "median_gap_days": 7.13796875,
    "releases": [
     {
+     "version": "6.34.0",
+     "tag": "gradio@6.34.0",
+     "date": "2026-12-17T23:24:44Z",
+     "url": "https://github.com/gradio-app/gradio/releases/tag/gradio%406.34.0",
+     "major": false,
+     "breaking": false
+    },
+    {
      "version": "6.33.1",
      "tag": "gradio@6.33.1",
      "date": "2026-12-15T14:44:10Z",
@@ -10354,6 +10474,14 @@
    "page": "https://vibecodingturkey.com/releases/graphiti",
    "median_gap_days": 12.77451388888889,
    "releases": [
+    {
+     "version": "1.0.1",
+     "tag": "v1.0.1",
+     "date": "2026-12-17T15:35:50Z",
+     "url": "https://github.com/getzep/graphiti/releases/tag/v1.0.1",
+     "major": false,
+     "breaking": true
+    },
     {
      "version": "1.0.0",
      "tag": "v1.0.0",
@@ -11218,8 +11346,16 @@
    "repo": "huggingface/huggingface_hub",
    "kind": "sdk",
    "page": "https://vibecodingturkey.com/releases/huggingface-hub",
-   "median_gap_days": 7.0106018518518525,
+   "median_gap_days": 6.987054398148148,
    "releases": [
+    {
+     "version": "2.8.0",
+     "tag": "v2.8.0",
+     "date": "2026-12-17T11:27:49Z",
+     "url": "https://github.com/huggingface/huggingface_hub/releases/tag/v2.8.0",
+     "major": false,
+     "breaking": true
+    },
     {
      "version": "2.7.0",
      "tag": "v2.7.0",
@@ -13256,8 +13392,24 @@
    "repo": "langfuse/langfuse",
    "kind": "eval",
    "page": "https://vibecodingturkey.com/releases/langfuse",
-   "median_gap_days": 1.0445428240740742,
+   "median_gap_days": 1.0199884259259258,
    "releases": [
+    {
+     "version": "4.101.0",
+     "tag": "v4.101.0",
+     "date": "2026-12-17T22:32:18Z",
+     "url": "https://github.com/langfuse/langfuse/releases/tag/v4.101.0",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "4.100.0",
+     "tag": "v4.100.0",
+     "date": "2026-12-17T12:56:57Z",
+     "url": "https://github.com/langfuse/langfuse/releases/tag/v4.100.0",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "4.99.0",
      "tag": "v4.99.0",
@@ -14144,8 +14296,40 @@
    "repo": "BerriAI/litellm",
    "kind": "framework",
    "page": "https://vibecodingturkey.com/releases/litellm",
-   "median_gap_days": 0.1483275462962963,
+   "median_gap_days": 0.08702546296296296,
    "releases": [
+    {
+     "version": "1.114.1",
+     "tag": "v1.114.1",
+     "date": "2026-12-18T05:02:38Z",
+     "url": "https://github.com/BerriAI/litellm/releases/tag/v1.114.1",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "1.113.7",
+     "tag": "v1.113.7",
+     "date": "2026-12-18T04:55:30Z",
+     "url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.7",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "1.112.9",
+     "tag": "v1.112.9",
+     "date": "2026-12-18T03:45:19Z",
+     "url": "https://github.com/BerriAI/litellm/releases/tag/v1.112.9",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "1.108.33",
+     "tag": "v1.108.33",
+     "date": "2026-12-18T02:45:43Z",
+     "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.33",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "1.113.6",
      "tag": "v1.113.6",
@@ -14812,8 +14996,64 @@
    "repo": "ggml-org/llama.cpp",
    "kind": "runtime",
    "page": "https://vibecodingturkey.com/releases/llama-cpp",
-   "median_gap_days": 0.01408564814814815,
+   "median_gap_days": 0.014809027777777779,
    "releases": [
+    {
+     "version": "b13435",
+     "tag": "b13435",
+     "date": "2026-12-17T19:03:14Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13433",
+     "tag": "b13433",
+     "date": "2026-12-17T18:46:39Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13433",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13432",
+     "tag": "b13432",
+     "date": "2026-12-17T18:27:43Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13432",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13418",
+     "tag": "b13418",
+     "date": "2026-12-17T14:19:32Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13418",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13417",
+     "tag": "b13417",
+     "date": "2026-12-17T12:52:12Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13417",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13415",
+     "tag": "b13415",
+     "date": "2026-12-17T12:11:59Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13415",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13414",
+     "tag": "b13414",
+     "date": "2026-12-17T11:39:07Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13414",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "b13413",
      "tag": "b13413",
@@ -19492,8 +19732,16 @@
    "repo": "mastra-ai/mastra",
    "kind": "framework",
    "page": "https://vibecodingturkey.com/releases/mastra",
-   "median_gap_days": 4.858784722222222,
+   "median_gap_days": 4.919751157407408,
    "releases": [
+    {
+     "version": "1.90.0",
+     "tag": "@mastra/core@1.90.0",
+     "date": "2026-12-17T23:00:04Z",
+     "url": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.90.0",
+     "major": false,
+     "breaking": true
+    },
     {
      "version": "1.89.0",
      "tag": "@mastra/core@1.89.0",
@@ -19694,8 +19942,16 @@
    "repo": "modelcontextprotocol/csharp-sdk",
    "kind": "mcp",
    "page": "https://vibecodingturkey.com/releases/mcp-csharp-sdk",
-   "median_gap_days": 19.86855324074074,
+   "median_gap_days": 16.91324652777778,
    "releases": [
+    {
+     "version": "2.5.0",
+     "tag": "v2.5.0",
+     "date": "2026-12-18T01:12:43Z",
+     "url": "https://github.com/modelcontextprotocol/csharp-sdk/releases/tag/v2.5.0",
+     "major": false,
+     "breaking": true
+    },
     {
      "version": "2.4.1",
      "tag": "v2.4.1",
@@ -20206,6 +20462,14 @@
    "page": "https://vibecodingturkey.com/releases/mcp-inspector",
    "median_gap_days": 6.289791666666666,
    "releases": [
+    {
+     "version": "2.20.0",
+     "tag": "2.20.0",
+     "date": "2026-12-18T07:43:20Z",
+     "url": "https://github.com/modelcontextprotocol/inspector/releases/tag/2.20.0",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "1.0.9",
      "tag": "1.0.9",
@@ -20789,6 +21053,14 @@
    "median_gap_days": 6.498559027777778,
    "releases": [
     {
+     "version": "3.16.0",
+     "tag": "rmcp-v3.16.0",
+     "date": "2026-12-17T20:06:47Z",
+     "url": "https://github.com/modelcontextprotocol/rust-sdk/releases/tag/rmcp-v3.16.0",
+     "major": false,
+     "breaking": false
+    },
+    {
      "version": "3.15.0",
      "tag": "rmcp-v3.15.0",
      "date": "2026-12-15T15:48:38Z",
@@ -20996,8 +21268,16 @@
    "repo": "modelcontextprotocol/servers",
    "kind": "mcp",
    "page": "https://vibecodingturkey.com/releases/mcp-servers",
-   "median_gap_days": 7.021851851851852,
+   "median_gap_days": 6.995648148148148,
    "releases": [
+    {
+     "version": "2.9.0",
+     "tag": "v2.9.0",
+     "date": "2026-12-18T07:16:33Z",
+     "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "2.8.0",
      "tag": "v2.8.0",
@@ -21086,8 +21366,16 @@
    "repo": "modelcontextprotocol/typescript-sdk",
    "kind": "mcp",
    "page": "https://vibecodingturkey.com/releases/mcp-typescript-sdk",
-   "median_gap_days": 12.839918981481482,
+   "median_gap_days": 12.36978587962963,
    "releases": [
+    {
+     "version": "2.6.0",
+     "tag": "v2.6.0",
+     "date": "2026-12-17T19:00:23Z",
+     "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "2.5.0",
      "tag": "v2.5.0",
@@ -21750,8 +22038,16 @@
    "repo": "mlflow/mlflow",
    "kind": "eval",
    "page": "https://vibecodingturkey.com/releases/mlflow",
-   "median_gap_days": 10.876950231481482,
+   "median_gap_days": 8.379820601851852,
    "releases": [
+    {
+     "version": "3.18.2",
+     "tag": "v3.18.2",
+     "date": "2026-12-17T17:52:35Z",
+     "url": "https://github.com/mlflow/mlflow/releases/tag/v3.18.2",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "3.13.1",
      "tag": "v3.13.1",
@@ -21970,6 +22266,14 @@
    "page": "https://vibecodingturkey.com/releases/mlx",
    "median_gap_days": 21.20025462962963,
    "releases": [
+    {
+     "version": "0.33.0",
+     "tag": "v0.33.0",
+     "date": "2026-12-18T07:28:54Z",
+     "url": "https://github.com/ml-explore/mlx/releases/tag/v0.33.0",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "0.32.5",
      "tag": "v0.32.5",
@@ -22310,6 +22614,38 @@
    "page": "https://vibecodingturkey.com/releases/n8n",
    "median_gap_days": 0.02212962962962963,
    "releases": [
+    {
+     "version": "3.6.8",
+     "tag": "n8n@3.6.8",
+     "date": "2026-12-18T10:09:17Z",
+     "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.8",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "1.123.111",
+     "tag": "n8n@1.123.111",
+     "date": "2026-12-18T08:42:16Z",
+     "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.111",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "2.50.16",
+     "tag": "n8n@2.50.16",
+     "date": "2026-12-18T08:23:59Z",
+     "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.16",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "3.6.7",
+     "tag": "n8n@3.6.7",
+     "date": "2026-12-18T08:19:55Z",
+     "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.7",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "3.6.6",
      "tag": "n8n@3.6.6",
@@ -23082,8 +23418,16 @@
    "repo": "ollama/ollama",
    "kind": "runtime",
    "page": "https://vibecodingturkey.com/releases/ollama",
-   "median_gap_days": 2.0626967592592593,
+   "median_gap_days": 2.156255787037037,
    "releases": [
+    {
+     "version": "0.40.24",
+     "tag": "v0.40.24",
+     "date": "2026-12-17T22:05:01Z",
+     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "0.40.23",
      "tag": "v0.40.23",
@@ -23691,6 +24035,14 @@
    "median_gap_days": 5.2450173611111115,
    "releases": [
     {
+     "version": "0.14.2",
+     "tag": "v0.14.2",
+     "date": "2026-12-18T01:23:38Z",
+     "url": "https://github.com/open-webui/open-webui/releases/tag/v0.14.2",
+     "major": false,
+     "breaking": false
+    },
+    {
      "version": "0.14.1",
      "tag": "v0.14.1",
      "date": "2026-12-17T09:10:47Z",
@@ -23882,8 +24234,16 @@
    "repo": "openai/openai-agents-js",
    "kind": "sdk",
    "page": "https://vibecodingturkey.com/releases/openai-agents-js",
-   "median_gap_days": 9.982783564814815,
+   "median_gap_days": 8.408877314814815,
    "releases": [
+    {
+     "version": "0.24.0",
+     "tag": "@openai/agents@0.24.0",
+     "date": "2026-12-18T04:13:19Z",
+     "url": "https://github.com/openai/openai-agents-js/releases/tag/%40openai/agents%400.24.0",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "0.23.2",
      "tag": "@openai/agents@0.23.2",
@@ -24152,6 +24512,14 @@
    "page": "https://vibecodingturkey.com/releases/openai-cli",
    "median_gap_days": 0.9586111111111111,
    "releases": [
+    {
+     "version": "1.66.0",
+     "tag": "v1.66.0",
+     "date": "2026-12-18T05:02:13Z",
+     "url": "https://github.com/openai/openai-cli/releases/tag/v1.66.0",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "1.65.0",
      "tag": "v1.65.0",
@@ -24610,8 +24978,16 @@
    "repo": "openai/openai-go",
    "kind": "sdk",
    "page": "https://vibecodingturkey.com/releases/openai-go",
-   "median_gap_days": 0.9248668981481482,
+   "median_gap_days": 0.9462615740740741,
    "releases": [
+    {
+     "version": "4.13.0",
+     "tag": "v4.13.0",
+     "date": "2026-12-18T03:39:22Z",
+     "url": "https://github.com/openai/openai-go/releases/tag/v4.13.0",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "4.12.0",
      "tag": "v4.12.0",
@@ -24919,6 +25295,14 @@
    "median_gap_days": 1.1921180555555555,
    "releases": [
     {
+     "version": "5.8.0",
+     "tag": "v5.8.0",
+     "date": "2026-12-18T03:57:38Z",
+     "url": "https://github.com/openai/openai-java/releases/tag/v5.8.0",
+     "major": false,
+     "breaking": false
+    },
+    {
      "version": "5.7.0",
      "tag": "v5.7.0",
      "date": "2026-12-16T23:53:50Z",
@@ -25206,8 +25590,16 @@
    "repo": "openai/openai-node",
    "kind": "sdk",
    "page": "https://vibecodingturkey.com/releases/openai-node",
-   "median_gap_days": 1.097939814814815,
+   "median_gap_days": 1.142986111111111,
    "releases": [
+    {
+     "version": "7.78.0",
+     "tag": "v7.78.0",
+     "date": "2026-12-18T03:39:36Z",
+     "url": "https://github.com/openai/openai-node/releases/tag/v7.78.0",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "7.77.0",
      "tag": "v7.77.0",
@@ -25506,6 +25898,14 @@
    "page": "https://vibecodingturkey.com/releases/openai-python",
    "median_gap_days": 1.0974594907407407,
    "releases": [
+    {
+     "version": "3.73.0",
+     "tag": "v3.73.0",
+     "date": "2026-12-18T03:37:56Z",
+     "url": "https://github.com/openai/openai-python/releases/tag/v3.73.0",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "3.72.0",
      "tag": "v3.72.0",
@@ -25821,6 +26221,22 @@
    "median_gap_days": 2.173159722222222,
    "releases": [
     {
+     "version": "2.6.3",
+     "tag": "v2.6.3",
+     "date": "2026-12-17T20:43:56Z",
+     "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.3",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "2.6.1",
+     "tag": "v2.6.1",
+     "date": "2026-12-17T12:59:06Z",
+     "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.1",
+     "major": false,
+     "breaking": false
+    },
+    {
      "version": "2.6.0",
      "tag": "v2.6.0",
      "date": "2026-12-17T08:44:52Z",
@@ -26070,6 +26486,14 @@
    "page": "https://vibecodingturkey.com/releases/openhands",
    "median_gap_days": 2.072060185185185,
    "releases": [
+    {
+     "version": "1.55.0",
+     "tag": "v1.55.0",
+     "date": "2026-12-18T02:51:49Z",
+     "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.55.0",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "1.54.0",
      "tag": "v1.54.0",
@@ -26852,8 +27276,40 @@
    "repo": "comet-ml/opik",
    "kind": "eval",
    "page": "https://vibecodingturkey.com/releases/opik",
-   "median_gap_days": 0.24649884259259258,
+   "median_gap_days": 0.1321585648148148,
    "releases": [
+    {
+     "version": "2.5.4",
+     "tag": "2.5.4",
+     "date": "2026-12-18T10:03:55Z",
+     "url": "https://github.com/comet-ml/opik/releases/tag/2.5.4",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "2.5.3",
+     "tag": "2.5.3",
+     "date": "2026-12-17T14:34:38Z",
+     "url": "https://github.com/comet-ml/opik/releases/tag/2.5.3",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "2.5.2",
+     "tag": "2.5.2",
+     "date": "2026-12-17T12:55:02Z",
+     "url": "https://github.com/comet-ml/opik/releases/tag/2.5.2",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "2.5.1",
+     "tag": "2.5.1",
+     "date": "2026-12-17T11:27:44Z",
+     "url": "https://github.com/comet-ml/opik/releases/tag/2.5.1",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "2.5.0",
      "tag": "2.5.0",
@@ -28009,6 +28465,14 @@
    "median_gap_days": 9.912337962962962,
    "releases": [
     {
+     "version": "0.0.88",
+     "tag": "v0.0.88",
+     "date": "2026-12-17T23:28:40Z",
+     "url": "https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.88",
+     "major": false,
+     "breaking": false
+    },
+    {
      "version": "0.0.87",
      "tag": "v0.0.87",
      "date": "2026-12-10T22:52:22Z",
@@ -29000,8 +29464,16 @@
    "repo": "QwenLM/qwen-code",
    "kind": "agent",
    "page": "https://vibecodingturkey.com/releases/qwen-code",
-   "median_gap_days": 1.2856423611111112,
+   "median_gap_days": 1.191267361111111,
    "releases": [
+    {
+     "version": "0.30.6",
+     "tag": "v0.30.6",
+     "date": "2026-12-17T17:30:16Z",
+     "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "0.30.5",
      "tag": "v0.30.5",
@@ -31984,8 +32456,56 @@
    "repo": "vercel/ai",
    "kind": "framework",
    "page": "https://vibecodingturkey.com/releases/vercel-ai-sdk",
-   "median_gap_days": 0.1586516203703704,
+   "median_gap_days": 0.06662037037037037,
    "releases": [
+    {
+     "version": "7.1.14",
+     "tag": "ai@7.1.14",
+     "date": "2026-12-17T22:59:03Z",
+     "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.14",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "7.1.13",
+     "tag": "ai@7.1.13",
+     "date": "2026-12-17T18:55:51Z",
+     "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.13",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "7.1.12",
+     "tag": "ai@7.1.12",
+     "date": "2026-12-17T18:23:55Z",
+     "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.12",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "5.0.301",
+     "tag": "ai@5.0.301",
+     "date": "2026-12-17T18:23:18Z",
+     "url": "https://github.com/vercel/ai/releases/tag/ai%405.0.301",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "6.0.350",
+     "tag": "ai@6.0.350",
+     "date": "2026-12-17T18:22:09Z",
+     "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.350",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "7.1.11",
+     "tag": "ai@7.1.11",
+     "date": "2026-12-17T16:46:13Z",
+     "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.11",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "6.0.349",
      "tag": "ai@6.0.349",
