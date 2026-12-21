@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T10:26:29.201Z",
+ "generated": "2026-12-21T12:20:25.792Z",
  "page": "https://vibecodingturkey.com/releases",
  "tools": [
   {
@@ -2618,8 +2618,16 @@
    "repo": "ccusage/ccusage",
    "kind": "cli",
    "page": "https://vibecodingturkey.com/releases/ccusage",
-   "median_gap_days": 1.0969965277777778,
+   "median_gap_days": 1.2149305555555556,
    "releases": [
+    {
+     "version": "20.1.4",
+     "tag": "v20.1.4",
+     "date": "2026-12-20T16:31:55Z",
+     "url": "https://github.com/ccusage/ccusage/releases/tag/v20.1.4",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "20.1.3",
      "tag": "v20.1.3",
@@ -7758,6 +7766,14 @@
    "page": "https://vibecodingturkey.com/releases/fastmcp",
    "median_gap_days": 1.5473148148148148,
    "releases": [
+    {
+     "version": "1.20.0",
+     "tag": "@prefecthq/fastmcp-ts@1.20.0",
+     "date": "2026-12-21T01:00:21Z",
+     "url": "https://github.com/PrefectHQ/fastmcp/releases/tag/%40prefecthq/fastmcp-ts%401.20.0",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "1.19.1",
      "tag": "@prefecthq/fastmcp-ts@1.19.1",
@@ -12997,6 +13013,14 @@
    "median_gap_days": 5.283084490740741,
    "releases": [
     {
+     "version": "1.7.1",
+     "tag": "langchain==1.7.1",
+     "date": "2026-12-21T06:50:01Z",
+     "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1",
+     "major": false,
+     "breaking": false
+    },
+    {
      "version": "1.7.0",
      "tag": "langchain==1.7.0",
      "date": "2026-12-15T00:01:25Z",
@@ -15220,8 +15244,168 @@
    "repo": "ggml-org/llama.cpp",
    "kind": "runtime",
    "page": "https://vibecodingturkey.com/releases/llama-cpp",
-   "median_gap_days": 0.013443287037037038,
+   "median_gap_days": 0.01474537037037037,
    "releases": [
+    {
+     "version": "b13565",
+     "tag": "b13565",
+     "date": "2026-12-21T09:43:39Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13565",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13563",
+     "tag": "b13563",
+     "date": "2026-12-21T08:15:59Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13563",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13562",
+     "tag": "b13562",
+     "date": "2026-12-21T06:56:56Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13562",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13561",
+     "tag": "b13561",
+     "date": "2026-12-21T06:40:53Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13561",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13560",
+     "tag": "b13560",
+     "date": "2026-12-21T06:18:50Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13560",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13559",
+     "tag": "b13559",
+     "date": "2026-12-20T22:18:50Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13559",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13558",
+     "tag": "b13558",
+     "date": "2026-12-20T21:47:30Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13558",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13557",
+     "tag": "b13557",
+     "date": "2026-12-20T21:32:07Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13557",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13556",
+     "tag": "b13556",
+     "date": "2026-12-20T21:11:42Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13556",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13555",
+     "tag": "b13555",
+     "date": "2026-12-20T20:51:28Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13555",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13554",
+     "tag": "b13554",
+     "date": "2026-12-20T20:33:01Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13554",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13552",
+     "tag": "b13552",
+     "date": "2026-12-20T20:14:44Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13552",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13551",
+     "tag": "b13551",
+     "date": "2026-12-20T19:56:37Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13551",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13550",
+     "tag": "b13550",
+     "date": "2026-12-20T18:16:26Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13550",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13549",
+     "tag": "b13549",
+     "date": "2026-12-20T17:21:14Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13549",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13548",
+     "tag": "b13548",
+     "date": "2026-12-20T14:22:49Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13548",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13547",
+     "tag": "b13547",
+     "date": "2026-12-20T12:57:58Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13547",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13546",
+     "tag": "b13546",
+     "date": "2026-12-20T12:40:49Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13546",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13545",
+     "tag": "b13545",
+     "date": "2026-12-20T12:23:50Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13545",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "b13544",
+     "tag": "b13544",
+     "date": "2026-12-20T12:10:15Z",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13544",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "b13537",
      "tag": "b13537",
@@ -22550,8 +22734,16 @@
    "repo": "mlflow/mlflow",
    "kind": "eval",
    "page": "https://vibecodingturkey.com/releases/mlflow",
-   "median_gap_days": 8.379820601851852,
+   "median_gap_days": 6.956701388888889,
    "releases": [
+    {
+     "version": "3.19.0",
+     "tag": "v3.19.0",
+     "date": "2026-12-21T05:24:01Z",
+     "url": "https://github.com/mlflow/mlflow/releases/tag/v3.19.0",
+     "major": false,
+     "breaking": true
+    },
     {
      "version": "3.18.2",
      "tag": "v3.18.2",
@@ -23124,8 +23316,16 @@
    "repo": "n8n-io/n8n",
    "kind": "app",
    "page": "https://vibecodingturkey.com/releases/n8n",
-   "median_gap_days": 0.02212962962962963,
+   "median_gap_days": 0.02461226851851852,
    "releases": [
+    {
+     "version": "2.50.17",
+     "tag": "n8n@2.50.17",
+     "date": "2026-12-21T08:20:29Z",
+     "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.17",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "3.6.8",
      "tag": "n8n@3.6.8",
@@ -25046,8 +25246,16 @@
    "repo": "openai/openai-cli",
    "kind": "sdk",
    "page": "https://vibecodingturkey.com/releases/openai-cli",
-   "median_gap_days": 0.9586111111111111,
+   "median_gap_days": 1.0250578703703703,
    "releases": [
+    {
+     "version": "1.66.1",
+     "tag": "v1.66.1",
+     "date": "2026-12-20T21:16:37Z",
+     "url": "https://github.com/openai/openai-cli/releases/tag/v1.66.1",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "1.66.0",
      "tag": "v1.66.0",
@@ -25516,6 +25724,14 @@
    "page": "https://vibecodingturkey.com/releases/openai-go",
    "median_gap_days": 0.9248668981481482,
    "releases": [
+    {
+     "version": "4.15.0",
+     "tag": "v4.15.0",
+     "date": "2026-12-20T22:52:52Z",
+     "url": "https://github.com/openai/openai-go/releases/tag/v4.15.0",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "4.14.0",
      "tag": "v4.14.0",
@@ -27911,6 +28127,30 @@
    "median_gap_days": 0.12177662037037036,
    "releases": [
     {
+     "version": "2.5.10",
+     "tag": "2.5.10",
+     "date": "2026-12-21T11:54:38Z",
+     "url": "https://github.com/comet-ml/opik/releases/tag/2.5.10",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "2.5.9",
+     "tag": "2.5.9",
+     "date": "2026-12-21T09:37:02Z",
+     "url": "https://github.com/comet-ml/opik/releases/tag/2.5.9",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "2.5.8",
+     "tag": "2.5.8",
+     "date": "2026-12-21T09:11:35Z",
+     "url": "https://github.com/comet-ml/opik/releases/tag/2.5.8",
+     "major": false,
+     "breaking": false
+    },
+    {
      "version": "2.5.7",
      "tag": "2.5.7",
      "date": "2026-12-18T17:14:09Z",
@@ -30144,8 +30384,16 @@
    "repo": "QwenLM/qwen-code",
    "kind": "agent",
    "page": "https://vibecodingturkey.com/releases/qwen-code",
-   "median_gap_days": 1.191267361111111,
+   "median_gap_days": 1.087361111111111,
    "releases": [
+    {
+     "version": "0.30.9",
+     "tag": "v0.30.9",
+     "date": "2026-12-20T18:54:24Z",
+     "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "0.30.8",
      "tag": "v0.30.8",
@@ -33146,6 +33394,22 @@
    "page": "https://vibecodingturkey.com/releases/vercel-ai-sdk",
    "median_gap_days": 0.13868055555555556,
    "releases": [
+    {
+     "version": "7.1.16",
+     "tag": "ai@7.1.16",
+     "date": "2026-12-20T23:38:20Z",
+     "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.16",
+     "major": false,
+     "breaking": false
+    },
+    {
+     "version": "5.0.302",
+     "tag": "ai@5.0.302",
+     "date": "2026-12-20T23:36:16Z",
+     "url": "https://github.com/vercel/ai/releases/tag/ai%405.0.302",
+     "major": false,
+     "breaking": false
+    },
     {
      "version": "6.0.351",
      "tag": "ai@6.0.351",

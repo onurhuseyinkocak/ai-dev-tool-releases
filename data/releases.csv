@@ -309,6 +309,7 @@ browser-use,Browser Use,browser-use/browser-use,framework,0.13.7,0.13.7,2026-07-
 browser-use,Browser Use,browser-use/browser-use,framework,0.13.6,0.13.6,2026-07-17T05:29:18Z,https://github.com/browser-use/browser-use/releases/tag/0.13.6,0,0
 browser-use,Browser Use,browser-use/browser-use,framework,0.13.5,0.13.5,2026-07-17T00:49:17Z,https://github.com/browser-use/browser-use/releases/tag/0.13.5,0,0
 browser-use,Browser Use,browser-use/browser-use,framework,0.13.4,0.13.4,2026-07-11T18:50:05Z,https://github.com/browser-use/browser-use/releases/tag/0.13.4,0,0
+ccusage,ccusage,ccusage/ccusage,cli,20.1.4,v20.1.4,2026-12-20T16:31:55Z,https://github.com/ccusage/ccusage/releases/tag/v20.1.4,0,0
 ccusage,ccusage,ccusage/ccusage,cli,20.1.3,v20.1.3,2026-12-09T12:10:07Z,https://github.com/ccusage/ccusage/releases/tag/v20.1.3,0,0
 ccusage,ccusage,ccusage/ccusage,cli,20.1.2,v20.1.2,2026-11-25T03:07:19Z,https://github.com/ccusage/ccusage/releases/tag/v20.1.2,0,0
 ccusage,ccusage,ccusage/ccusage,cli,20.1.1,v20.1.1,2026-11-23T19:18:39Z,https://github.com/ccusage/ccusage/releases/tag/v20.1.1,0,0
@@ -920,6 +921,7 @@ fastchat,FastChat,lm-sys/FastChat,runtime,0.2.14,v0.2.14,2023-06-14T16:55:46Z,ht
 fastchat,FastChat,lm-sys/FastChat,runtime,0.2.9,v0.2.9,2023-05-15T13:39:44Z,https://github.com/lm-sys/FastChat/releases/tag/v0.2.9,0,0
 fastchat,FastChat,lm-sys/FastChat,runtime,0.2.5,v0.2.5,2023-05-01T21:57:21Z,https://github.com/lm-sys/FastChat/releases/tag/v0.2.5,0,0
 fastchat,FastChat,lm-sys/FastChat,runtime,0.2.3,v0.2.3,2023-04-21T09:48:03Z,https://github.com/lm-sys/FastChat/releases/tag/v0.2.3,0,0
+fastmcp,FastMCP,PrefectHQ/fastmcp,mcp,1.20.0,@prefecthq/fastmcp-ts@1.20.0,2026-12-21T01:00:21Z,https://github.com/PrefectHQ/fastmcp/releases/tag/%40prefecthq/fastmcp-ts%401.20.0,0,0
 fastmcp,FastMCP,PrefectHQ/fastmcp,mcp,1.19.1,@prefecthq/fastmcp-ts@1.19.1,2026-12-15T21:13:15Z,https://github.com/PrefectHQ/fastmcp/releases/tag/%40prefecthq/fastmcp-ts%401.19.1,0,0
 fastmcp,FastMCP,PrefectHQ/fastmcp,mcp,3.4.16,v3.4.16,2026-12-15T17:58:48Z,https://github.com/PrefectHQ/fastmcp/releases/tag/v3.4.16,0,0
 fastmcp,FastMCP,PrefectHQ/fastmcp,mcp,4.2.10,v4.2.10,2026-12-15T17:58:39Z,https://github.com/PrefectHQ/fastmcp/releases/tag/v4.2.10,0,0
@@ -1541,6 +1543,7 @@ lancedb,LanceDB,lancedb/lancedb,data,0.24.0,v0.24.0,2026-01-22T01:10:36Z,https:/
 lancedb,LanceDB,lancedb/lancedb,data,0.23.1,v0.23.1,2026-01-02T17:39:35Z,https://github.com/lancedb/lancedb/releases/tag/v0.23.1,0,0
 lancedb,LanceDB,lancedb/lancedb,data,0.23.0,v0.23.0,2025-12-16T16:58:56Z,https://github.com/lancedb/lancedb/releases/tag/v0.23.0,0,1
 lancedb,LanceDB,lancedb/lancedb,data,0.22.3,v0.22.3,2025-11-07T04:59:34Z,https://github.com/lancedb/lancedb/releases/tag/v0.22.3,0,0
+langchain,LangChain (Python),langchain-ai/langchain,framework,1.7.1,langchain==1.7.1,2026-12-21T06:50:01Z,https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1,0,0
 langchain,LangChain (Python),langchain-ai/langchain,framework,1.7.0,langchain==1.7.0,2026-12-15T00:01:25Z,https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0,0,0
 langchain,LangChain (Python),langchain-ai/langchain,framework,1.6.0,langchain==1.6.0,2026-12-10T21:20:06Z,https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0,0,0
 langchain,LangChain (Python),langchain-ai/langchain,framework,1.5.3,langchain==1.5.3,2026-12-09T02:15:57Z,https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3,0,0
@@ -1808,6 +1811,26 @@ litgpt,LitGPT,Lightning-AI/litgpt,train,0.4.12,v0.4.12,2024-09-11T19:43:17Z,http
 litgpt,LitGPT,Lightning-AI/litgpt,train,0.4.11,v0.4.11,2024-08-23T17:42:08Z,https://github.com/Lightning-AI/litgpt/releases/tag/v0.4.11,0,0
 litgpt,LitGPT,Lightning-AI/litgpt,train,0.4.10,v0.4.10,2024-08-14T01:39:16Z,https://github.com/Lightning-AI/litgpt/releases/tag/v0.4.10,0,0
 litgpt,LitGPT,Lightning-AI/litgpt,train,0.4.9,v0.4.9,2024-08-08T15:43:57Z,https://github.com/Lightning-AI/litgpt/releases/tag/v0.4.9,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13565,b13565,2026-12-21T09:43:39Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13565,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13563,b13563,2026-12-21T08:15:59Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13563,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13562,b13562,2026-12-21T06:56:56Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13562,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13561,b13561,2026-12-21T06:40:53Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13561,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13560,b13560,2026-12-21T06:18:50Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13560,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13559,b13559,2026-12-20T22:18:50Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13559,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13558,b13558,2026-12-20T21:47:30Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13558,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13557,b13557,2026-12-20T21:32:07Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13557,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13556,b13556,2026-12-20T21:11:42Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13556,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13555,b13555,2026-12-20T20:51:28Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13555,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13554,b13554,2026-12-20T20:33:01Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13554,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13552,b13552,2026-12-20T20:14:44Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13552,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13551,b13551,2026-12-20T19:56:37Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13551,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13550,b13550,2026-12-20T18:16:26Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13550,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13549,b13549,2026-12-20T17:21:14Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13549,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13548,b13548,2026-12-20T14:22:49Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13548,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13547,b13547,2026-12-20T12:57:58Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13547,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13546,b13546,2026-12-20T12:40:49Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13546,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13545,b13545,2026-12-20T12:23:50Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13545,0,0
+llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13544,b13544,2026-12-20T12:10:15Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13544,0,0
 llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13537,b13537,2026-12-20T10:09:20Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13537,0,0
 llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13536,b13536,2026-12-20T09:51:56Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13536,0,0
 llama-cpp,llama.cpp,ggml-org/llama.cpp,runtime,b13535,b13535,2026-12-20T09:38:26Z,https://github.com/ggml-org/llama.cpp/releases/tag/b13535,0,0
@@ -2693,6 +2716,7 @@ mistral-python,Mistral Python SDK,mistralai/client-python,sdk,2.9.0,v2.9.0,2026-
 mistral-python,Mistral Python SDK,mistralai/client-python,sdk,2.8.0,v2.8.0,2026-07-28T15:17:21Z,https://github.com/mistralai/client-python/releases/tag/v2.8.0,0,0
 mistral-python,Mistral Python SDK,mistralai/client-python,sdk,2.7.2,v2.7.2,2026-07-24T13:06:58Z,https://github.com/mistralai/client-python/releases/tag/v2.7.2,0,0
 mistral-python,Mistral Python SDK,mistralai/client-python,sdk,2.7.1,v2.7.1,2026-07-21T13:12:53Z,https://github.com/mistralai/client-python/releases/tag/v2.7.1,0,0
+mlflow,MLflow,mlflow/mlflow,eval,3.19.0,v3.19.0,2026-12-21T05:24:01Z,https://github.com/mlflow/mlflow/releases/tag/v3.19.0,0,1
 mlflow,MLflow,mlflow/mlflow,eval,3.18.2,v3.18.2,2026-12-17T17:52:35Z,https://github.com/mlflow/mlflow/releases/tag/v3.18.2,0,0
 mlflow,MLflow,mlflow/mlflow,eval,3.13.1,v3.13.1,2026-12-17T02:28:22Z,https://github.com/mlflow/mlflow/releases/tag/v3.13.1,0,0
 mlflow,MLflow,mlflow/mlflow,eval,3.8.3,v3.8.3,2026-12-14T09:52:13Z,https://github.com/mlflow/mlflow/releases/tag/v3.8.3,0,0
@@ -2761,6 +2785,7 @@ mlx-lm,MLX LM,ml-explore/mlx-lm,runtime,0.28.2,v0.28.2,2025-10-02T14:21:54Z,http
 mlx-lm,MLX LM,ml-explore/mlx-lm,runtime,0.28.1,v0.28.1,2025-09-27T02:22:02Z,https://github.com/ml-explore/mlx-lm/releases/tag/v0.28.1,0,0
 mlx-lm,MLX LM,ml-explore/mlx-lm,runtime,0.28.0,v0.28.0,2025-09-17T21:24:54Z,https://github.com/ml-explore/mlx-lm/releases/tag/v0.28.0,0,0
 mlx-lm,MLX LM,ml-explore/mlx-lm,runtime,0.27.1,v0.27.1,2025-09-04T16:03:49Z,https://github.com/ml-explore/mlx-lm/releases/tag/v0.27.1,0,0
+n8n,n8n,n8n-io/n8n,app,2.50.17,n8n@2.50.17,2026-12-21T08:20:29Z,https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.17,0,0
 n8n,n8n,n8n-io/n8n,app,3.6.8,n8n@3.6.8,2026-12-18T10:09:17Z,https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.8,0,0
 n8n,n8n,n8n-io/n8n,app,1.123.111,n8n@1.123.111,2026-12-18T08:42:16Z,https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.111,0,0
 n8n,n8n,n8n-io/n8n,app,2.50.16,n8n@2.50.16,2026-12-18T08:23:59Z,https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.16,0,0
@@ -2990,6 +3015,7 @@ openai-agents-python,OpenAI Agents SDK (Python),openai/openai-agents-python,sdk,
 openai-agents-python,OpenAI Agents SDK (Python),openai/openai-agents-python,sdk,0.18.2,v0.18.2,2026-07-11T01:07:46Z,https://github.com/openai/openai-agents-python/releases/tag/v0.18.2,0,0
 openai-agents-python,OpenAI Agents SDK (Python),openai/openai-agents-python,sdk,0.18.1,v0.18.1,2026-07-09T23:38:36Z,https://github.com/openai/openai-agents-python/releases/tag/v0.18.1,0,0
 openai-agents-python,OpenAI Agents SDK (Python),openai/openai-agents-python,sdk,0.18.0,v0.18.0,2026-07-07T06:01:55Z,https://github.com/openai/openai-agents-python/releases/tag/v0.18.0,0,0
+openai-cli,OpenAI CLI,openai/openai-cli,sdk,1.66.1,v1.66.1,2026-12-20T21:16:37Z,https://github.com/openai/openai-cli/releases/tag/v1.66.1,0,0
 openai-cli,OpenAI CLI,openai/openai-cli,sdk,1.66.0,v1.66.0,2026-12-18T05:02:13Z,https://github.com/openai/openai-cli/releases/tag/v1.66.0,0,0
 openai-cli,OpenAI CLI,openai/openai-cli,sdk,1.65.0,v1.65.0,2026-12-16T18:02:36Z,https://github.com/openai/openai-cli/releases/tag/v1.65.0,0,0
 openai-cli,OpenAI CLI,openai/openai-cli,sdk,1.64.0,v1.64.0,2026-12-11T23:27:14Z,https://github.com/openai/openai-cli/releases/tag/v1.64.0,0,0
@@ -3046,6 +3072,7 @@ openai-dotnet,OpenAI .NET SDK,openai/openai-dotnet,sdk,2.3.0,OpenAI_2.3.0,2025-0
 openai-dotnet,OpenAI .NET SDK,openai/openai-dotnet,sdk,2.2.0,OpenAI_2.2.0,2025-07-03T00:06:15Z,https://github.com/openai/openai-dotnet/releases/tag/OpenAI_2.2.0,0,0
 openai-dotnet,OpenAI .NET SDK,openai/openai-dotnet,sdk,2.1.0,OpenAI_2.1.0,2024-12-04T21:32:59Z,https://github.com/openai/openai-dotnet/releases/tag/OpenAI_2.1.0,0,0
 openai-dotnet,OpenAI .NET SDK,openai/openai-dotnet,sdk,2.0.0,OpenAI_2.0.0,2024-09-30T23:07:00Z,https://github.com/openai/openai-dotnet/releases/tag/OpenAI_2.0.0,1,0
+openai-go,OpenAI Go SDK,openai/openai-go,sdk,4.15.0,v4.15.0,2026-12-20T22:52:52Z,https://github.com/openai/openai-go/releases/tag/v4.15.0,0,0
 openai-go,OpenAI Go SDK,openai/openai-go,sdk,4.14.0,v4.14.0,2026-12-18T17:18:51Z,https://github.com/openai/openai-go/releases/tag/v4.14.0,0,0
 openai-go,OpenAI Go SDK,openai/openai-go,sdk,4.13.0,v4.13.0,2026-12-18T03:39:22Z,https://github.com/openai/openai-go/releases/tag/v4.13.0,0,0
 openai-go,OpenAI Go SDK,openai/openai-go,sdk,4.12.0,v4.12.0,2026-12-16T23:15:38Z,https://github.com/openai/openai-go/releases/tag/v4.12.0,0,0
@@ -3334,6 +3361,9 @@ openrouter-ai-sdk-provider,OpenRouter AI SDK Provider,OpenRouterTeam/ai-sdk-prov
 openrouter-ai-sdk-provider,OpenRouter AI SDK Provider,OpenRouterTeam/ai-sdk-provider,sdk,2.2.4,2.2.4,2026-03-07T04:47:06Z,https://github.com/OpenRouterTeam/ai-sdk-provider/releases/tag/2.2.4,0,0
 openrouter-ai-sdk-provider,OpenRouter AI SDK Provider,OpenRouterTeam/ai-sdk-provider,sdk,2.2.3,2.2.3,2026-02-10T23:55:02Z,https://github.com/OpenRouterTeam/ai-sdk-provider/releases/tag/2.2.3,0,0
 openrouter-ai-sdk-provider,OpenRouter AI SDK Provider,OpenRouterTeam/ai-sdk-provider,sdk,2.2.2,2.2.2,2026-02-10T18:04:39Z,https://github.com/OpenRouterTeam/ai-sdk-provider/releases/tag/2.2.2,0,0
+opik,Opik,comet-ml/opik,eval,2.5.10,2.5.10,2026-12-21T11:54:38Z,https://github.com/comet-ml/opik/releases/tag/2.5.10,0,0
+opik,Opik,comet-ml/opik,eval,2.5.9,2.5.9,2026-12-21T09:37:02Z,https://github.com/comet-ml/opik/releases/tag/2.5.9,0,0
+opik,Opik,comet-ml/opik,eval,2.5.8,2.5.8,2026-12-21T09:11:35Z,https://github.com/comet-ml/opik/releases/tag/2.5.8,0,0
 opik,Opik,comet-ml/opik,eval,2.5.7,2.5.7,2026-12-18T17:14:09Z,https://github.com/comet-ml/opik/releases/tag/2.5.7,0,0
 opik,Opik,comet-ml/opik,eval,2.5.6,2.5.6,2026-12-18T14:00:35Z,https://github.com/comet-ml/opik/releases/tag/2.5.6,0,0
 opik,Opik,comet-ml/opik,eval,2.5.5,2.5.5,2026-12-18T12:41:33Z,https://github.com/comet-ml/opik/releases/tag/2.5.5,0,0
@@ -3601,6 +3631,7 @@ qdrant,Qdrant,qdrant/qdrant,data,1.15.5,v1.15.5,2025-09-30T12:23:50Z,https://git
 qdrant,Qdrant,qdrant/qdrant,data,1.15.4,v1.15.4,2025-08-27T11:24:04Z,https://github.com/qdrant/qdrant/releases/tag/v1.15.4,0,0
 qdrant,Qdrant,qdrant/qdrant,data,1.15.3,v1.15.3,2025-08-14T16:30:06Z,https://github.com/qdrant/qdrant/releases/tag/v1.15.3,0,0
 qdrant,Qdrant,qdrant/qdrant,data,1.15.2,v1.15.2,2025-08-11T18:04:43Z,https://github.com/qdrant/qdrant/releases/tag/v1.15.2,0,0
+qwen-code,Qwen Code,QwenLM/qwen-code,agent,0.30.9,v0.30.9,2026-12-20T18:54:24Z,https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9,0,0
 qwen-code,Qwen Code,QwenLM/qwen-code,agent,0.30.8,v0.30.8,2026-12-19T23:28:41Z,https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8,0,0
 qwen-code,Qwen Code,QwenLM/qwen-code,agent,0.30.6,v0.30.6,2026-12-17T17:30:16Z,https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6,0,0
 qwen-code,Qwen Code,QwenLM/qwen-code,agent,0.30.5,v0.30.5,2026-12-17T01:19:53Z,https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5,0,1
@@ -3956,6 +3987,8 @@ twinny,twinny,twinnydotdev/twinny,editor,3.11.0,v3.11.0,2024-04-08T19:35:56Z,htt
 twinny,twinny,twinnydotdev/twinny,editor,3.10.8,v3.10.8,2024-04-01T20:56:21Z,https://github.com/twinnydotdev/twinny/releases/tag/v3.10.8,0,0
 twinny,twinny,twinnydotdev/twinny,editor,3.10.0,v3.10.0,2024-03-28T13:08:46Z,https://github.com/twinnydotdev/twinny/releases/tag/v3.10.0,0,0
 twinny,twinny,twinnydotdev/twinny,editor,3.8.0,v3.8.0,2024-03-19T13:28:13Z,https://github.com/twinnydotdev/twinny/releases/tag/v3.8.0,0,0
+vercel-ai-sdk,Vercel AI SDK,vercel/ai,framework,7.1.16,ai@7.1.16,2026-12-20T23:38:20Z,https://github.com/vercel/ai/releases/tag/ai%407.1.16,0,0
+vercel-ai-sdk,Vercel AI SDK,vercel/ai,framework,5.0.302,ai@5.0.302,2026-12-20T23:36:16Z,https://github.com/vercel/ai/releases/tag/ai%405.0.302,0,0
 vercel-ai-sdk,Vercel AI SDK,vercel/ai,framework,6.0.351,ai@6.0.351,2026-12-18T20:57:47Z,https://github.com/vercel/ai/releases/tag/ai%406.0.351,0,0
 vercel-ai-sdk,Vercel AI SDK,vercel/ai,framework,7.1.15,ai@7.1.15,2026-12-18T17:38:05Z,https://github.com/vercel/ai/releases/tag/ai%407.1.15,0,0
 vercel-ai-sdk,Vercel AI SDK,vercel/ai,framework,7.1.14,ai@7.1.14,2026-12-17T22:59:03Z,https://github.com/vercel/ai/releases/tag/ai%407.1.14,0,0
